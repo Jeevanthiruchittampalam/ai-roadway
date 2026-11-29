@@ -1580,7 +1580,7 @@
    "t": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
    "u": "https://twitter.com/thsottiaux/status/2125784147889393806",
    "s": "Hacker News",
-   "score": 5
+   "score": 5.1
   },
   {
    "t": "AI made self-hosting fun again",
@@ -1668,7 +1668,7 @@
    "t": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "u": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "s": "Hacker News",
-   "score": 2.2
+   "score": 2.3
   },
   {
    "t": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -1692,6 +1692,14 @@
    "t": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
    "u": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
    "s": "The Verge",
+   "score": 1
+  }
+ ],
+ "2026-11-29": [
+  {
+   "t": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "u": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "s": "TechCrunch",
    "score": 1
   }
  ]
