@@ -1700,7 +1700,7 @@
    "t": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "u": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
    "s": "Hacker News",
-   "score": 5.5
+   "score": 5.6
   },
   {
    "t": "Four federal cases trace $974M in Nvidia chips and servers to China",
@@ -1753,6 +1753,24 @@
    "score": 5
   },
   {
+   "t": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "u": "https://cirg.org/statements/1/",
+   "s": "Hacker News",
+   "score": 5
+  },
+  {
+   "t": "Cryptanalytic result from Anthropic: paper title leaked",
+   "u": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "s": "Hacker News",
+   "score": 4.2
+  },
+  {
+   "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "u": "https://weights-as-code.pages.dev/",
+   "s": "Hacker News",
+   "score": 4.1
+  },
+  {
    "t": "Apple strikes deals with news publishers to make Siri AI more useful",
    "u": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
    "s": "TechCrunch",
@@ -1765,16 +1783,10 @@
    "score": 4
   },
   {
-   "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "u": "https://weights-as-code.pages.dev/",
+   "t": "CrowdGPT – A Collaboratively Trained AI",
+   "u": "https://www.crowdgpt.net/",
    "s": "Hacker News",
-   "score": 3.7
-  },
-  {
-   "t": "Cryptanalytic result from Anthropic: paper title leaked",
-   "u": "https://twitter.com/justalexoki/status/2127397764250456277",
-   "s": "Hacker News",
-   "score": 3.4
+   "score": 3.2
   },
   {
    "t": "Netomi unlocks the agentic web for the enterprise",
@@ -1795,6 +1807,12 @@
    "score": 3
   },
   {
+   "t": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+   "u": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+   "s": "Hacker News",
+   "score": 2.8
+  },
+  {
    "t": "How agents are reshaping software engineering",
    "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "s": "Google AI",
@@ -1809,24 +1827,6 @@
   {
    "t": "AI has helped crack the No. 1 problem in math. What now?",
    "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "s": "MIT Technology Review",
-   "score": 2
-  },
-  {
-   "t": "Here’s what you need to know about AI’s potential threat to encryption",
-   "u": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-   "s": "MIT Technology Review",
-   "score": 2
-  },
-  {
-   "t": "Greater Zurich: A frontier lab for physical AI",
-   "u": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "s": "MIT Technology Review",
-   "score": 2
-  },
-  {
-   "t": "AI learns from us. How can we learn from AI?",
-   "u": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
    "s": "MIT Technology Review",
    "score": 2
   }

@@ -1,39 +1,40 @@
 {
- "updated": "2026-11-30T21:24:07.718Z",
+ "updated": "2026-12-01T16:00:26.732Z",
  "firstDay": "2026-11-06",
  "months": [
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
  "big": {
-  "d": "2026-11-17",
-  "t": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-  "u": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-  "s": "TechCrunch"
+  "d": "2026-12-01",
+  "t": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "u": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "s": "MIT Technology Review"
  },
  "runnersUp": [
   {
-   "d": "2026-11-17",
-   "t": "Nvidia’s Board Has No Plans to Bring Back Jensen Huang",
-   "u": "https://www.wired.com/story/nvidias-board-has-no-plans-to-reinstate-jensen-huang/",
-   "s": "Wired"
+   "d": "2026-12-01",
+   "t": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "u": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+   "s": "The Verge"
   },
   {
-   "d": "2026-11-24",
-   "t": "Tidal bans AI-generated music",
-   "u": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
-   "s": "Hacker News"
+   "d": "2026-12-01",
+   "t": "Building the next cognitive network",
+   "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "s": "MIT Technology Review"
   },
   {
-   "d": "2026-11-24",
-   "t": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "u": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-   "s": "Ars Technica"
+   "d": "2026-12-01",
+   "t": "Securing the enterprise with AI detection and response",
+   "u": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "s": "MIT Technology Review"
   },
   {
-   "d": "2026-11-24",
-   "t": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-   "u": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-   "s": "Wired"
+   "d": "2026-12-01",
+   "t": "Raising the stakes for enterprise networks with AI modernization",
+   "u": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "s": "MIT Technology Review"
   }
  ]
 }
