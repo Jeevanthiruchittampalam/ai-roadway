@@ -1741,6 +1741,12 @@
  ],
  "2026-11-30": [
   {
+   "t": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "u": "https://cirg.org/statements/1/",
+   "s": "Hacker News",
+   "score": 5.2
+  },
+  {
    "t": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
    "u": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
    "s": "TechCrunch",
@@ -1753,12 +1759,6 @@
    "score": 5
   },
   {
-   "t": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "u": "https://cirg.org/statements/1/",
-   "s": "Hacker News",
-   "score": 5
-  },
-  {
    "t": "Cryptanalytic result from Anthropic: paper title leaked",
    "u": "https://twitter.com/justalexoki/status/2127397764250456277",
    "s": "Hacker News",
@@ -1767,6 +1767,12 @@
   {
    "t": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "u": "https://weights-as-code.pages.dev/",
+   "s": "Hacker News",
+   "score": 4.1
+  },
+  {
+   "t": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "u": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
    "s": "Hacker News",
    "score": 4.1
   },
@@ -1783,10 +1789,16 @@
    "score": 4
   },
   {
+   "t": "We're rolling out a new model training control for Search Services History.",
+   "u": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "s": "Google AI",
+   "score": 4
+  },
+  {
    "t": "CrowdGPT – A Collaboratively Trained AI",
    "u": "https://www.crowdgpt.net/",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.4
   },
   {
    "t": "Netomi unlocks the agentic web for the enterprise",
@@ -1813,22 +1825,10 @@
    "score": 2.8
   },
   {
-   "t": "How agents are reshaping software engineering",
-   "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "s": "Google AI",
-   "score": 2
-  },
-  {
-   "t": "We're rolling out a new model training control for Search Services History.",
-   "u": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "s": "Google AI",
-   "score": 2
-  },
-  {
-   "t": "AI has helped crack the No. 1 problem in math. What now?",
-   "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "s": "MIT Technology Review",
-   "score": 2
+   "t": "AI is now smarter than me",
+   "u": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "s": "Hacker News",
+   "score": 2.1
   }
  ]
 }

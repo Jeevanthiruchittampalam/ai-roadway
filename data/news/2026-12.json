@@ -1,10 +1,64 @@
 {
  "2026-12-01": [
   {
+   "t": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "u": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "s": "TechCrunch",
+   "score": 6
+  },
+  {
+   "t": "Google will allow you to opt out of AI training without losing your search history",
+   "u": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "s": "The Verge",
+   "score": 6
+  },
+  {
    "t": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
    "u": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
    "s": "MIT Technology Review",
    "score": 4
+  },
+  {
+   "t": "OpenAI and AWS expand partnership at re:Invent",
+   "u": "https://openai.com/index/openai-aws-reinvent-2026",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "u": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "s": "Google DeepMind",
+   "score": 4
+  },
+  {
+   "t": "Meta’s Muse Charm is officially on sale",
+   "u": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "Muse Charm launches this week, and it’s going on sale today",
+   "u": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "u": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "s": "Wired",
+   "score": 4
+  },
+  {
+   "t": "Anthropic suspended us in the busiest week of the year",
+   "u": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "s": "Hacker News",
+   "score": 3.9
+  },
+  {
+   "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "u": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "s": "Hacker News",
+   "score": 3.7
   },
   {
    "t": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -13,74 +67,70 @@
    "score": 3
   },
   {
+   "t": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "u": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "s": "Google DeepMind",
+   "score": 3
+  },
+  {
+   "t": "You can now use Claude by talking to your Apple Watch",
+   "u": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "u": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
    "t": "Building the next cognitive network",
    "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
    "s": "MIT Technology Review",
    "score": 2
+  }
+ ],
+ "2026-12-02": [
+  {
+   "t": "Code-driven AI illustrations are more useful than images from image models",
+   "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "s": "Hacker News",
+   "score": 2.2
   },
   {
-   "t": "Securing the enterprise with AI detection and response",
-   "u": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "s": "MIT Technology Review",
-   "score": 2
-  },
-  {
-   "t": "Raising the stakes for enterprise networks with AI modernization",
-   "u": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "s": "MIT Technology Review",
-   "score": 2
-  },
-  {
-   "t": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "u": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+   "t": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "u": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
    "s": "The Verge",
    "score": 2
   },
   {
-   "t": "Huang defends China chip strategy, denies national security violations",
-   "u": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-   "u": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-   "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "u": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "u": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "u": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "t": "Will Congress hunt Jensen Huang for sport?",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
    "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "u": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "s": "TechCrunch",
    "score": 1
   },
   {
-   "t": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-   "u": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-   "s": "Wired",
+   "t": "Motional goes driverless in Las Vegas",
+   "u": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "s": "TechCrunch",
    "score": 1
   },
   {
-   "t": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
-   "u": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-   "s": "Wired",
+   "t": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "u": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "s": "TechCrunch",
    "score": 1
   },
   {
-   "t": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-   "u": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+   "t": "AI Has So Many Problems. Local AI Might Solve Them All",
+   "u": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
    "s": "Wired",
    "score": 1
   }
