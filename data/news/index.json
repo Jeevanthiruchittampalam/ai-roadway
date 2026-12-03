@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:51:18.423Z",
+ "updated": "2026-12-03T18:08:24.127Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -31,10 +31,10 @@
    "s": "TechCrunch"
   },
   {
-   "d": "2026-11-25",
-   "t": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-   "u": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-   "s": "TechCrunch"
+   "d": "2026-12-02",
+   "t": "Anthropic and OpenAI should release their secret internal models",
+   "u": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "s": "Hacker News"
   }
  ]
 }

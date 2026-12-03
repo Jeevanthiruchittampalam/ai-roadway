@@ -52,13 +52,13 @@
    "t": "Anthropic suspended us in the busiest week of the year",
    "u": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
    "s": "Hacker News",
-   "score": 3.9
+   "score": 4
   },
   {
    "t": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
    "u": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
    "s": "Hacker News",
-   "score": 3.7
+   "score": 3.8
   },
   {
    "t": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -85,53 +85,193 @@
    "score": 3
   },
   {
-   "t": "Building the next cognitive network",
-   "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "s": "MIT Technology Review",
-   "score": 2
+   "t": "The unfolding Jensen Huang scandal: a timeline",
+   "u": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "s": "TechCrunch",
+   "score": 3
   }
  ],
  "2026-12-02": [
   {
-   "t": "Code-driven AI illustrations are more useful than images from image models",
-   "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "t": "Anthropic and OpenAI should release their secret internal models",
+   "u": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "s": "Hacker News",
-   "score": 2.2
+   "score": 6.3
   },
   {
-   "t": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-   "u": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "t": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "u": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "s": "OpenAI",
+   "score": 6
+  },
+  {
+   "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "u": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "s": "Hacker News",
+   "score": 4.9
+  },
+  {
+   "t": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "u": "https://openai.com/business/customer-stories/godaddy",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "AWS is making Anthropic Claude available on-premises for the first time",
+   "u": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "u": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
    "s": "The Verge",
-   "score": 2
+   "score": 4
   },
   {
-   "t": "Will Congress hunt Jensen Huang for sport?",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+   "t": "The demand for frontier intelligence",
+   "u": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "u": "https://openai.com/business/customer-stories/leave-a-nest",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Joint statement on transition to post-quantum cryptography",
+   "u": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Bringing dots to more people in ChatGPT",
+   "u": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Momentic builds software tests that adapt as products change",
+   "u": "https://openai.com/business/customer-stories/momentic",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "u": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "u": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
    "s": "The Verge",
-   "score": 2
+   "score": 3
   },
   {
-   "t": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "u": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "s": "TechCrunch",
-   "score": 1
+   "t": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "u": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "s": "Ars Technica",
+   "score": 3
+  }
+ ],
+ "2026-12-03": [
+  {
+   "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "u": "https://openai.com/business/customer-stories/intuit",
+   "s": "OpenAI",
+   "score": 4
   },
   {
-   "t": "Motional goes driverless in Las Vegas",
-   "u": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "s": "TechCrunch",
-   "score": 1
+   "t": "Introducing mid-conversation instructions in the Gemini API",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+   "s": "Google AI",
+   "score": 4
   },
   {
-   "t": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "u": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "s": "TechCrunch",
-   "score": 1
+   "t": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "u": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "s": "The Verge",
+   "score": 3
   },
   {
-   "t": "AI Has So Many Problems. Local AI Might Solve Them All",
-   "u": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+   "t": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "u": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
    "s": "Wired",
+   "score": 3
+  },
+  {
+   "t": "Anatomy of an AI Kill Chain",
+   "u": "https://ai-killchain.airwars.org/",
+   "s": "Hacker News",
+   "score": 2.9
+  },
+  {
+   "t": "Rethinking governance for AI at scale",
+   "u": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Building for two complementary modes of AI work",
+   "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "u": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "u": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "u": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "u": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "s": "Wired",
+   "score": 2
+  },
+  {
+   "t": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "u": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "u": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Dew’s new web browser is an Arc alternative with AI agents",
+   "u": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "s": "TechCrunch",
    "score": 1
   }
  ]
