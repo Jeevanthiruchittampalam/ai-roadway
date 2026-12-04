@@ -280,13 +280,25 @@
    "t": "I quit big tech to build with AI",
    "u": "https://drawsolve.com/blog/building-with-ai",
    "s": "Hacker News",
+   "score": 4.3
+  },
+  {
+   "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "u": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "s": "Hacker News",
+   "score": 4.2
+  },
+  {
+   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "u": "https://an.dywa.ng/ecc.html",
+   "s": "Hacker News",
    "score": 3.7
   },
   {
    "t": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "u": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.4
   },
   {
    "t": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -295,16 +307,46 @@
    "score": 3
   },
   {
+   "t": "Expanding AI access for California’s public servants",
+   "u": "https://openai.com/index/expanding-ai-access-california-government",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "Claude still falls for old jailbreak exploits",
+   "u": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "Intellectual Debt After Generative AI",
+   "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "s": "Hacker News",
+   "score": 2.7
+  },
+  {
    "t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
    "u": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
    "s": "TechCrunch",
    "score": 2
   },
   {
-   "t": "Intellectual Debt After Generative AI",
-   "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "s": "Hacker News",
-   "score": 1.9
+   "t": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "u": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "s": "TechCrunch",
+   "score": 2
   },
   {
    "t": "AI video can now reframe reality, making it harder than ever to tell what’s real",
