@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:08:24.127Z",
+ "updated": "2026-12-04T13:26:06.023Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -25,16 +25,16 @@
    "s": "Wired"
   },
   {
-   "d": "2026-11-23",
-   "t": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-   "u": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-   "s": "TechCrunch"
-  },
-  {
    "d": "2026-12-02",
    "t": "Anthropic and OpenAI should release their secret internal models",
    "u": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "s": "Hacker News"
+  },
+  {
+   "d": "2026-11-23",
+   "t": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+   "u": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+   "s": "TechCrunch"
   }
  ]
 }

@@ -96,7 +96,7 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "u": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "s": "Hacker News",
-   "score": 6.3
+   "score": 6.5
   },
   {
    "t": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -108,7 +108,7 @@
    "t": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
    "u": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
    "s": "Hacker News",
-   "score": 4.9
+   "score": 5
   },
   {
    "t": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -185,6 +185,12 @@
  ],
  "2026-12-03": [
   {
+   "t": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "u": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "s": "The Verge",
+   "score": 5
+  },
+  {
    "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "u": "https://openai.com/business/customer-stories/intuit",
    "s": "OpenAI",
@@ -197,10 +203,28 @@
    "score": 4
   },
   {
-   "t": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "u": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "t": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "u": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "s": "Wired",
+   "score": 4
+  },
+  {
+   "t": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
    "s": "The Verge",
-   "score": 3
+   "score": 4
+  },
+  {
+   "t": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "u": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "s": "Ars Technica",
+   "score": 4
+  },
+  {
+   "t": "Anatomy of an AI Kill Chain",
+   "u": "https://ai-killchain.airwars.org/",
+   "s": "Hacker News",
+   "score": 3.2
   },
   {
    "t": "The Jensen Huang Scandal Has Only Gotten Worse",
@@ -209,10 +233,28 @@
    "score": 3
   },
   {
-   "t": "Anatomy of an AI Kill Chain",
-   "u": "https://ai-killchain.airwars.org/",
-   "s": "Hacker News",
-   "score": 2.9
+   "t": "How we measure alignment",
+   "u": "https://openai.com/index/how-we-measure-alignment",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Pillsbury is rethinking access to its collective legal knowledge",
+   "u": "https://openai.com/business/customer-stories/pillsbury",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "The latest AI news we announced in November 2026",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "s": "Google AI",
+   "score": 3
+  },
+  {
+   "t": "3 Gemini holiday trends — and prompts to try",
+   "u": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "s": "Google AI",
+   "score": 3
   },
   {
    "t": "Rethinking governance for AI at scale",
@@ -231,47 +273,55 @@
    "u": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
    "s": "TechCrunch",
    "score": 2
+  }
+ ],
+ "2026-12-04": [
+  {
+   "t": "I quit big tech to build with AI",
+   "u": "https://drawsolve.com/blog/building-with-ai",
+   "s": "Hacker News",
+   "score": 3.7
   },
   {
-   "t": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "u": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "t": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "u": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "s": "Hacker News",
+   "score": 3.2
+  },
+  {
+   "t": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "u": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "u": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
    "s": "TechCrunch",
    "score": 2
   },
   {
-   "t": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "u": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "s": "TechCrunch",
-   "score": 2
+   "t": "Intellectual Debt After Generative AI",
+   "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "s": "Hacker News",
+   "score": 1.9
   },
   {
-   "t": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "t": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "u": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
    "s": "The Verge",
-   "score": 2
+   "score": 1
   },
   {
-   "t": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "u": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "t": "AI Kids Toys Are Close to Extinction This Christmas",
+   "u": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
    "s": "Wired",
-   "score": 2
-  },
-  {
-   "t": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "u": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "s": "TechCrunch",
    "score": 1
   },
   {
-   "t": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "u": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "Dew’s new web browser is an Arc alternative with AI agents",
-   "u": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "s": "TechCrunch",
+   "t": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "u": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "s": "Wired",
    "score": 1
   }
  ]
