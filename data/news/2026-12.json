@@ -277,6 +277,12 @@
  ],
  "2026-12-04": [
   {
+   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "u": "https://an.dywa.ng/ecc.html",
+   "s": "Hacker News",
+   "score": 4.9
+  },
+  {
    "t": "I quit big tech to build with AI",
    "u": "https://drawsolve.com/blog/building-with-ai",
    "s": "Hacker News",
@@ -289,28 +295,28 @@
    "score": 4.4
   },
   {
-   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "u": "https://an.dywa.ng/ecc.html",
-   "s": "Hacker News",
-   "score": 4.4
-  },
-  {
-   "t": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-   "u": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-   "s": "Hacker News",
-   "score": 3.4
-  },
-  {
    "t": "Claude still falls for old jailbreak exploits",
    "u": "https://spectrum.ieee.org/anthropic-ipo-security",
    "s": "Hacker News",
-   "score": 3.4
+   "score": 3.6
   },
   {
    "t": "Intellectual Debt After Generative AI",
    "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.6
+  },
+  {
+   "t": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "u": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "s": "Hacker News",
+   "score": 3.5
+  },
+  {
+   "t": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "s": "Hacker News",
+   "score": 3.1
   },
   {
    "t": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -325,16 +331,16 @@
    "score": 3
   },
   {
-   "t": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-   "u": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "s": "Hacker News",
-   "score": 3
-  },
-  {
    "t": "Sierra completes 3 months of work in 2 days with Codex",
    "u": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "s": "OpenAI",
    "score": 3
+  },
+  {
+   "t": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "u": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "s": "Hacker News",
+   "score": 2.9
   },
   {
    "t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -359,12 +365,6 @@
    "u": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
    "s": "The Verge",
    "score": 1
-  },
-  {
-   "t": "AI Kids Toys Are Close to Extinction This Christmas",
-   "u": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-   "s": "Wired",
-   "score": 1
   }
  ],
  "2026-12-05": [
@@ -372,7 +372,13 @@
    "t": "My OpenAI Dot made a discovery without me asking",
    "u": "https://echo.ls/dots-cwc/",
    "s": "Hacker News",
-   "score": 3.9
+   "score": 5
+  },
+  {
+   "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "u": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "s": "Hacker News",
+   "score": 3
   },
   {
    "t": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -385,6 +391,24 @@
    "u": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "s": "TechCrunch",
    "score": 2
+  },
+  {
+   "t": "Jensen Huang does not recall",
+   "u": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "u": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "u": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
