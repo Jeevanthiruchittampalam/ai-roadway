@@ -257,6 +257,12 @@
    "score": 3
   },
   {
+   "t": "Redmond WA Police secretly implemented AI mass surveillance",
+   "u": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "s": "Hacker News",
+   "score": 2.1
+  },
+  {
    "t": "Rethinking governance for AI at scale",
    "u": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "s": "MIT Technology Review",
@@ -267,12 +273,6 @@
    "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "s": "MIT Technology Review",
    "score": 2
-  },
-  {
-   "t": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "u": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "s": "TechCrunch",
-   "score": 2
   }
  ],
  "2026-12-04": [
@@ -280,25 +280,37 @@
    "t": "I quit big tech to build with AI",
    "u": "https://drawsolve.com/blog/building-with-ai",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
   },
   {
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "u": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
    "s": "Hacker News",
-   "score": 4.2
+   "score": 4.4
   },
   {
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "u": "https://an.dywa.ng/ecc.html",
    "s": "Hacker News",
-   "score": 3.7
+   "score": 4.4
   },
   {
    "t": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
    "u": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
    "s": "Hacker News",
    "score": 3.4
+  },
+  {
+   "t": "Claude still falls for old jailbreak exploits",
+   "u": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "s": "Hacker News",
+   "score": 3.4
+  },
+  {
+   "t": "Intellectual Debt After Generative AI",
+   "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "s": "Hacker News",
+   "score": 3.2
   },
   {
    "t": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -319,16 +331,10 @@
    "score": 3
   },
   {
-   "t": "Claude still falls for old jailbreak exploits",
-   "u": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "s": "Hacker News",
+   "t": "Sierra completes 3 months of work in 2 days with Codex",
+   "u": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "s": "OpenAI",
    "score": 3
-  },
-  {
-   "t": "Intellectual Debt After Generative AI",
-   "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "s": "Hacker News",
-   "score": 2.7
   },
   {
    "t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -359,12 +365,26 @@
    "u": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
    "s": "Wired",
    "score": 1
+  }
+ ],
+ "2026-12-05": [
+  {
+   "t": "My OpenAI Dot made a discovery without me asking",
+   "u": "https://echo.ls/dots-cwc/",
+   "s": "Hacker News",
+   "score": 3.9
   },
   {
-   "t": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-   "u": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-   "s": "Wired",
-   "score": 1
+   "t": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "u": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "u": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "s": "TechCrunch",
+   "score": 2
   }
  ]
 }
