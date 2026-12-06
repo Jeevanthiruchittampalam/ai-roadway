@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-05T17:10:51.439Z",
+ "updated": "2026-12-06T07:26:47.822Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
   "2026-12"
  ],
  "big": {
-  "d": "2026-11-24",
-  "t": "Tidal bans AI-generated music",
-  "u": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+  "d": "2026-12-05",
+  "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "u": "https://www.anthropic.com/news/joint-statement-cryptography",
   "s": "Hacker News"
  },
  "runnersUp": [
   {
-   "d": "2026-11-24",
-   "t": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-   "u": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-   "s": "Ars Technica"
+   "d": "2026-12-05",
+   "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "s": "OpenAI"
   },
   {
-   "d": "2026-11-24",
-   "t": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
-   "u": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-   "s": "Wired"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "Anthropic and OpenAI should release their secret internal models",
-   "u": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "s": "Hacker News"
-  },
-  {
-   "d": "2026-11-23",
-   "t": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-   "u": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+   "d": "2026-12-05",
+   "t": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
    "s": "TechCrunch"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "s": "The Verge"
+  },
+  {
+   "d": "2026-11-24",
+   "t": "Tidal bans AI-generated music",
+   "u": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+   "s": "Hacker News"
   }
  ]
 }

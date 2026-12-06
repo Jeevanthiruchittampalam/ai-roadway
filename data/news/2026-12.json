@@ -286,23 +286,23 @@
    "t": "I quit big tech to build with AI",
    "u": "https://drawsolve.com/blog/building-with-ai",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 4.5
   },
   {
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
    "u": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
    "s": "Hacker News",
-   "score": 4.4
-  },
-  {
-   "t": "Claude still falls for old jailbreak exploits",
-   "u": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "s": "Hacker News",
-   "score": 3.6
+   "score": 4.5
   },
   {
    "t": "Intellectual Debt After Generative AI",
    "u": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "s": "Hacker News",
+   "score": 3.8
+  },
+  {
+   "t": "Claude still falls for old jailbreak exploits",
+   "u": "https://spectrum.ieee.org/anthropic-ipo-security",
    "s": "Hacker News",
    "score": 3.6
   },
@@ -340,7 +340,7 @@
    "t": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
    "u": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
    "s": "Hacker News",
-   "score": 2.9
+   "score": 3
   },
   {
    "t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -369,10 +369,40 @@
  ],
  "2026-12-05": [
   {
+   "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "u": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "s": "Hacker News",
+   "score": 12
+  },
+  {
+   "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "s": "OpenAI",
+   "score": 10
+  },
+  {
+   "t": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "s": "TechCrunch",
+   "score": 8
+  },
+  {
+   "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "s": "The Verge",
+   "score": 8
+  },
+  {
    "t": "My OpenAI Dot made a discovery without me asking",
    "u": "https://echo.ls/dots-cwc/",
    "s": "Hacker News",
-   "score": 5
+   "score": 5.2
+  },
+  {
+   "t": "Anthropic is not living up to its ideals",
+   "u": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "s": "Hacker News",
+   "score": 3.4
   },
   {
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -408,6 +438,18 @@
    "t": "Vagueposting Is Fueling AI-Related Encryption Panic",
    "u": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
    "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "u": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "s": "The Verge",
    "score": 1
   }
  ]
