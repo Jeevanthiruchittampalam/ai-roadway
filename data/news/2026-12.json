@@ -280,7 +280,7 @@
    "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
    "u": "https://an.dywa.ng/ecc.html",
    "s": "Hacker News",
-   "score": 4.9
+   "score": 5
   },
   {
    "t": "I quit big tech to build with AI",
@@ -402,7 +402,7 @@
    "t": "Anthropic is not living up to its ideals",
    "u": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
    "s": "Hacker News",
-   "score": 3.4
+   "score": 3.5
   },
   {
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -450,6 +450,32 @@
    "t": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
    "s": "The Verge",
+   "score": 1
+  }
+ ],
+ "2026-12-06": [
+  {
+   "t": "LLM UI Smells and How to Avoid Them",
+   "u": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "s": "Hacker News",
+   "score": 2
+  },
+  {
+   "t": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "u": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "YouTube is demonetizing AI music",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "u": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "s": "Wired",
    "score": 1
   }
  ]
