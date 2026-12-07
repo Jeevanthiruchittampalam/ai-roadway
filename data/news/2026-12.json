@@ -408,7 +408,7 @@
    "t": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
    "u": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "s": "Hacker News",
-   "score": 3
+   "score": 3.1
   },
   {
    "t": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
@@ -461,16 +461,16 @@
  ],
  "2026-12-06": [
   {
-   "t": "LLM UI Smells and How to Avoid Them",
-   "u": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "s": "Hacker News",
-   "score": 4.7
-  },
-  {
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "u": "https://twitter.com/game00dev/status/2129709935953076495",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 5.3
+  },
+  {
+   "t": "LLM UI Smells and How to Avoid Them",
+   "u": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "s": "Hacker News",
+   "score": 5
   },
   {
    "t": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
@@ -482,7 +482,7 @@
    "t": "NSA weighing restrictions on AI-powered cryptography work",
    "u": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "s": "Hacker News",
-   "score": 2.1
+   "score": 2.9
   },
   {
    "t": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
@@ -524,6 +524,98 @@
    "t": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
    "u": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
    "s": "TechCrunch",
+   "score": 1
+  }
+ ],
+ "2026-12-07": [
+  {
+   "t": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "u": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "s": "Google AI",
+   "score": 3
+  },
+  {
+   "t": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "u": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "s": "MIT Technology Review",
+   "score": 3
+  },
+  {
+   "t": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "u": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "u": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "u": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "u": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Cohere updates its open source transcription model, launches a nano version",
+   "u": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "u": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "s": "Hacker News",
+   "score": 1.9
+  },
+  {
+   "t": "Suno wants to redefine what counts as AI-generated music with new label",
+   "u": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "u": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Welcome to the age of AI paranoia",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "u": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+   "s": "Ars Technica",
+   "score": 1
+  },
+  {
+   "t": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "u": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "s": "Ars Technica",
+   "score": 1
+  },
+  {
+   "t": "Ars Live: How to make sure AI benefits society",
+   "u": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "s": "Ars Technica",
    "score": 1
   }
  ]
