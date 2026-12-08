@@ -286,7 +286,7 @@
    "t": "I quit big tech to build with AI",
    "u": "https://drawsolve.com/blog/building-with-ai",
    "s": "Hacker News",
-   "score": 4.5
+   "score": 4.6
   },
   {
    "t": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
@@ -464,7 +464,7 @@
    "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
    "u": "https://twitter.com/game00dev/status/2129709935953076495",
    "s": "Hacker News",
-   "score": 5.3
+   "score": 5.4
   },
   {
    "t": "LLM UI Smells and How to Avoid Them",
@@ -547,6 +547,12 @@
    "score": 3
   },
   {
+   "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "u": "https://news.ycombinator.com/item?id=50796504",
+   "s": "Hacker News",
+   "score": 2.5
+  },
+  {
    "t": "AI’s cryptography scare exposed a communication problem that isn’t going away",
    "u": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
    "s": "MIT Technology Review",
@@ -580,7 +586,7 @@
    "t": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "u": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
    "s": "Hacker News",
-   "score": 1.9
+   "score": 2
   },
   {
    "t": "Suno wants to redefine what counts as AI-generated music with new label",
@@ -611,12 +617,14 @@
    "u": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
    "s": "Ars Technica",
    "score": 1
-  },
+  }
+ ],
+ "2026-12-08": [
   {
-   "t": "Ars Live: How to make sure AI benefits society",
-   "u": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "s": "Ars Technica",
-   "score": 1
+   "t": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "u": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "s": "Wired",
+   "score": 2
   }
  ]
 }
