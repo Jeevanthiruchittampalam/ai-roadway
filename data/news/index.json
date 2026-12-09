@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:53:45.287Z",
+ "updated": "2026-12-09T01:50:15.346Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -19,6 +19,12 @@
    "s": "OpenAI"
   },
   {
+   "d": "2026-12-08",
+   "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "s": "Ars Technica"
+  },
+  {
    "d": "2026-12-05",
    "t": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
    "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -29,12 +35,6 @@
    "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "s": "The Verge"
-  },
-  {
-   "d": "2026-12-06",
-   "t": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "u": "https://twitter.com/game00dev/status/2129709935953076495",
-   "s": "Hacker News"
   }
  ]
 }
