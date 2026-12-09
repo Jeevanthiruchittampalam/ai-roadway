@@ -550,7 +550,13 @@
    "t": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "u": "https://news.ycombinator.com/item?id=50796504",
    "s": "Hacker News",
-   "score": 2.9
+   "score": 3
+  },
+  {
+   "t": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "u": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "s": "Hacker News",
+   "score": 2.1
   },
   {
    "t": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -580,12 +586,6 @@
    "t": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
    "s": "The Verge",
-   "score": 2
-  },
-  {
-   "t": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "u": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "s": "Hacker News",
    "score": 2
   },
   {
@@ -684,7 +684,7 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "u": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "s": "Hacker News",
-   "score": 4.2
+   "score": 4.3
   },
   {
    "t": "Millennium expands access to OpenAI models and expertise",
@@ -693,22 +693,114 @@
    "score": 4
   },
   {
+   "t": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "u": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "State of AI, 2026",
+   "u": "https://openrouter.ai/state-of-ai/2026",
+   "s": "Hacker News",
+   "score": 3.4
+  },
+  {
    "t": "Scaling a coordinated response to critical vulnerabilities",
    "u": "https://openai.com/index/vulnerability-response-with-ai",
    "s": "OpenAI",
    "score": 3
+  }
+ ],
+ "2026-12-09": [
+  {
+   "t": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "s": "TechCrunch",
+   "score": 6
   },
   {
-   "t": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "u": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "t": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "u": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "s": "OpenAI",
+   "score": 5
+  },
+  {
+   "t": "Google is rolling out its Gemini AI agent for work",
+   "u": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "s": "The Verge",
+   "score": 5
+  },
+  {
+   "t": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "u": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "u": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "u": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "s": "Ars Technica",
+   "score": 4
+  },
+  {
+   "t": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "u": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "s": "Wired",
+   "score": 4
+  },
+  {
+   "t": "Why are we taking AI executives seriously?",
+   "u": "https://news.ycombinator.com/item?id=50822944",
+   "s": "Hacker News",
+   "score": 3.8
+  },
+  {
+   "t": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "u": "https://twitter.com/i/trending/2130681329087906197",
+   "s": "Hacker News",
+   "score": 3.8
+  },
+  {
+   "t": "How much water and electricity does AI use?",
+   "u": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "s": "OpenAI",
    "score": 3
   },
   {
-   "t": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "u": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "t": "Try your Google AI Ultra plan in eligible coding agents",
+   "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "s": "Google AI",
    "score": 3
+  },
+  {
+   "t": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "u": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "s": "MIT Technology Review",
+   "score": 3
+  },
+  {
+   "t": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "u": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "We’re co-designing an AI research assistant for policymakers.",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "s": "Google AI",
+   "score": 2
   }
  ]
 }
