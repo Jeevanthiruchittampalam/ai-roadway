@@ -684,7 +684,7 @@
    "t": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
    "u": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
   },
   {
    "t": "Millennium expands access to OpenAI models and expertise",
@@ -702,7 +702,7 @@
    "t": "State of AI, 2026",
    "u": "https://openrouter.ai/state-of-ai/2026",
    "s": "Hacker News",
-   "score": 3.4
+   "score": 3.5
   },
   {
    "t": "Scaling a coordinated response to critical vulnerabilities",
@@ -719,6 +719,12 @@
    "score": 6
   },
   {
+   "t": "Anthropic tries to block Claude from being used to crack security systems",
+   "u": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "s": "Hacker News",
+   "score": 5.9
+  },
+  {
    "t": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
    "u": "https://openai.com/index/violence-interventions-in-chatgpt",
    "s": "OpenAI",
@@ -729,6 +735,12 @@
    "u": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
    "s": "The Verge",
    "score": 5
+  },
+  {
+   "t": "Why are we taking AI executives seriously?",
+   "u": "https://news.ycombinator.com/item?id=50822944",
+   "s": "Hacker News",
+   "score": 4.3
   },
   {
    "t": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -755,16 +767,22 @@
    "score": 4
   },
   {
-   "t": "Why are we taking AI executives seriously?",
-   "u": "https://news.ycombinator.com/item?id=50822944",
-   "s": "Hacker News",
-   "score": 3.8
-  },
-  {
    "t": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
    "u": "https://twitter.com/i/trending/2130681329087906197",
    "s": "Hacker News",
    "score": 3.8
+  },
+  {
+   "t": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "u": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "s": "Hacker News",
+   "score": 3.7
+  },
+  {
+   "t": "Theta – A foundation model trained on neural network weights directly",
+   "u": "https://weightspacelabs.ai/theta/",
+   "s": "Hacker News",
+   "score": 3.3
   },
   {
    "t": "How much water and electricity does AI use?",
@@ -783,24 +801,62 @@
    "u": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "s": "MIT Technology Review",
    "score": 3
-  },
+  }
+ ],
+ "2026-12-10": [
   {
-   "t": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "u": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "s": "TechCrunch",
+   "t": "Honoring human rights defenders",
+   "u": "https://openai.com/index/honoring-human-rights-defenders",
+   "s": "OpenAI",
    "score": 3
   },
   {
-   "t": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "u": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "s": "TechCrunch",
+   "t": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "u": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "s": "Google DeepMind",
    "score": 3
   },
   {
-   "t": "We’re co-designing an AI research assistant for policymakers.",
-   "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "s": "Google AI",
+   "t": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "s": "Hacker News",
+   "score": 2.5
+  },
+  {
+   "t": "Nvidia just issued a slew of new warnings about problems with its business",
+   "u": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "s": "TechCrunch",
    "score": 2
+  },
+  {
+   "t": "I wore Google’s trendy new AI glasses for a week",
+   "u": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "u": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "u": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+   "u": "https://www.wired.com/story/flora-ai-ivy-agent/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "u": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
