@@ -96,7 +96,7 @@
    "t": "Anthropic and OpenAI should release their secret internal models",
    "u": "https://www.dwarkesh.com/p/no-internal-external-gap",
    "s": "Hacker News",
-   "score": 6.5
+   "score": 6.6
   },
   {
    "t": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -705,16 +705,22 @@
    "score": 3.5
   },
   {
-   "t": "Scaling a coordinated response to critical vulnerabilities",
-   "u": "https://openai.com/index/vulnerability-response-with-ai",
-   "s": "OpenAI",
-   "score": 3
+   "t": "I am curious about the anti-AI motivations",
+   "u": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "s": "Hacker News",
+   "score": 3.1
   }
  ],
  "2026-12-09": [
   {
    "t": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
    "u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "s": "TechCrunch",
+   "score": 6
+  },
+  {
+   "t": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "u": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
    "s": "TechCrunch",
    "score": 6
   },
@@ -740,18 +746,12 @@
    "t": "Why are we taking AI executives seriously?",
    "u": "https://news.ycombinator.com/item?id=50822944",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
   },
   {
    "t": "How Mazda and OpenAI are rethinking automotive design with Astra",
    "u": "https://openai.com/index/mazda-openai-automotive-design-astra",
    "s": "OpenAI",
-   "score": 4
-  },
-  {
-   "t": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "u": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "s": "TechCrunch",
    "score": 4
   },
   {
@@ -805,6 +805,24 @@
  ],
  "2026-12-10": [
   {
+   "t": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "u": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "u": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "u": "https://twitter.com/superalesha/status/2130956967006908910",
+   "s": "Hacker News",
+   "score": 3.8
+  },
+  {
    "t": "Honoring human rights defenders",
    "u": "https://openai.com/index/honoring-human-rights-defenders",
    "s": "OpenAI",
@@ -817,10 +835,52 @@
    "score": 3
   },
   {
+   "t": "Investing in San Francisco",
+   "u": "https://openai.com/index/investing-in-san-francisco-housing",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Additional privacy information for Australian users",
+   "u": "https://openai.com/policies/au-privacy-information",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Reconstructing molecular structures with AI",
+   "u": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Accurate, robust transcription for real-world audio",
+   "u": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "s": "Google DeepMind",
+   "score": 3
+  },
+  {
+   "t": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "u": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "s": "The Verge",
+   "score": 3
+  },
+  {
+   "t": "Google’s new Gemini transcription models are built right into the app",
+   "u": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "s": "The Verge",
+   "score": 3
+  },
+  {
+   "t": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "u": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "s": "Ars Technica",
+   "score": 3
+  },
+  {
    "t": "A bill to provide for federal oversight of frontier AI [pdf]",
    "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "s": "Hacker News",
-   "score": 2.5
+   "score": 2.7
   },
   {
    "t": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -833,29 +893,37 @@
    "u": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
    "s": "The Verge",
    "score": 2
+  }
+ ],
+ "2026-12-11": [
+  {
+   "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "s": "Hacker News",
+   "score": 3
   },
   {
-   "t": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "u": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "t": "Is your son an open source AI hacker?",
+   "u": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "s": "Hacker News",
+   "score": 2.1
+  },
+  {
+   "t": "Nvidia’s stock gives back its Huang bump entirely",
+   "u": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
    "s": "TechCrunch",
-   "score": 1
+   "score": 2
   },
   {
-   "t": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "u": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "t": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+   "u": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+   "s": "Wired",
+   "score": 2
+  },
+  {
+   "t": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "u": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
    "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-   "u": "https://www.wired.com/story/flora-ai-ivy-agent/",
-   "s": "Wired",
-   "score": 1
-  },
-  {
-   "t": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "u": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-   "s": "Wired",
    "score": 1
   }
  ]
