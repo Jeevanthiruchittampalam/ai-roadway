@@ -880,7 +880,7 @@
    "t": "A bill to provide for federal oversight of frontier AI [pdf]",
    "u": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
    "s": "Hacker News",
-   "score": 2.7
+   "score": 2.8
   },
   {
    "t": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -897,16 +897,64 @@
  ],
  "2026-12-11": [
   {
-   "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "t": "GPT-6.3 Astra",
+   "u": "https://openai.com/index/introducing-gpt-6-3-astra/",
    "s": "Hacker News",
-   "score": 3
+   "score": 6
   },
   {
    "t": "Is your son an open source AI hacker?",
    "u": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
    "s": "Hacker News",
-   "score": 2.1
+   "score": 5
+  },
+  {
+   "t": "Introducing GPT‑6.3 Astra",
+   "u": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "s": "OpenAI",
+   "score": 5
+  },
+  {
+   "t": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "u": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "s": "Hacker News",
+   "score": 5
+  },
+  {
+   "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "s": "Hacker News",
+   "score": 4.7
+  },
+  {
+   "t": "OpenFace – A permanent archive for open-source AI models",
+   "u": "https://openface.co/",
+   "s": "Hacker News",
+   "score": 4.5
+  },
+  {
+   "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "u": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "s": "Hacker News",
+   "score": 4.1
+  },
+  {
+   "t": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "u": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "Easing power grid congestion",
+   "u": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "s": "Google DeepMind",
+   "score": 3
+  },
+  {
+   "t": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "s": "The Verge",
+   "score": 3
   },
   {
    "t": "Nvidia’s stock gives back its Huang bump entirely",
@@ -921,8 +969,28 @@
    "score": 2
   },
   {
-   "t": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "u": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "t": "Why dim software factories are the way forward",
+   "u": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Jensen Huang had another bad day in Congress",
+   "u": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "s": "The Verge",
+   "score": 2
+  }
+ ],
+ "2026-12-12": [
+  {
+   "t": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "u": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
    "s": "TechCrunch",
    "score": 1
   }
