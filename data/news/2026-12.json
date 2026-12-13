@@ -921,14 +921,14 @@
    "score": 5
   },
   {
-   "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "s": "Hacker News",
-   "score": 4.9
-  },
-  {
    "t": "OpenFace – A permanent archive for open-source AI models",
    "u": "https://openface.co/",
+   "s": "Hacker News",
+   "score": 5
+  },
+  {
+   "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "s": "Hacker News",
    "score": 4.9
   },
@@ -936,7 +936,7 @@
    "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
    "u": "https://twitter.com/echinaceous/status/2130878499208724658",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 4.2
   },
   {
    "t": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -992,7 +992,7 @@
    "t": "Search smuggling: AI rigs its research to prove its point",
    "u": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "s": "Hacker News",
-   "score": 3.8
+   "score": 3.9
   },
   {
    "t": "Google may have paused its work with data labeling startup Mercor",
@@ -1047,6 +1047,14 @@
    "u": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
    "s": "Wired",
    "score": 1
+  }
+ ],
+ "2026-12-13": [
+  {
+   "t": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "u": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "s": "Wired",
+   "score": 2
   }
  ]
 }
