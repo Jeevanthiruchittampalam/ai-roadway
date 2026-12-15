@@ -998,7 +998,7 @@
    "t": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
    "u": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
    "s": "Hacker News",
-   "score": 3.1
+   "score": 3.8
   },
   {
    "t": "Researchers derailed AI cyberattacks with video games",
@@ -1072,7 +1072,7 @@
    "t": "AI is writing the equivalent of the public internet every 15 days",
    "u": "https://www.sid.ai/research/llm-output-vs-human-text",
    "s": "Hacker News",
-   "score": 2.6
+   "score": 2.8
   },
   {
    "t": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
@@ -1091,14 +1091,112 @@
    "u": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
    "s": "TechCrunch",
    "score": 1
+  },
+  {
+   "t": "There’s more to the AI Viking slop that’s circulating on the internet",
+   "u": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+   "s": "TechCrunch",
+   "score": 1
   }
  ],
  "2026-12-14": [
   {
+   "t": "Google’s new Gemini agent takes on Muse and Instinct",
+   "u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "s": "TechCrunch",
+   "score": 5
+  },
+  {
+   "t": "Google Takes on Meta’s Muse With Gemini Agent",
+   "u": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "s": "Wired",
+   "score": 5
+  },
+  {
+   "t": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "u": "https://openai.com/index/norad-tracks-santa-2026",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "Preserving human understanding in the age of superintelligence",
+   "u": "https://openai.com/index/preserving-human-understanding",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "u": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "Apple’s iOS 27.3 update expands Siri AI",
+   "u": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "Apple is delaying Siri Recap and Live Rewind",
+   "u": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "Gemini Agent",
+   "u": "https://gemini.google/overview/agent/",
+   "s": "Hacker News",
+   "score": 3.9
+  },
+  {
+   "t": "Ask HN: How do you deal with AI anxiety?",
+   "u": "https://news.ycombinator.com/item?id=50890747",
+   "s": "Hacker News",
+   "score": 3.4
+  },
+  {
    "t": "Young viewers are losing interest in AI-made content",
    "u": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
    "s": "Hacker News",
-   "score": 2.3
+   "score": 3.3
+  },
+  {
+   "t": "Meet Skydive",
+   "u": "https://openai.com/index/meet-skydive",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Is insurance the answer?",
+   "u": "https://openai.com/index/is-insurance-the-answer",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "How teams across MIXI build software with Codex",
+   "u": "https://openai.com/business/customer-stories/mixi-codex",
+   "s": "OpenAI",
+   "score": 3
+  }
+ ],
+ "2026-12-15": [
+  {
+   "t": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "u": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "s": "TechCrunch",
+   "score": 1
   }
  ]
 }
