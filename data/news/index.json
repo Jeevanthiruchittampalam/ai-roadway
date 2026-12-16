@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:42:42.928Z",
+ "updated": "2026-12-16T18:55:34.975Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -13,6 +13,18 @@
  },
  "runnersUp": [
   {
+   "d": "2026-12-16",
+   "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "s": "TechCrunch"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "s": "Ars Technica"
+  },
+  {
    "d": "2026-12-05",
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -23,18 +35,6 @@
    "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
    "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
    "s": "Ars Technica"
-  },
-  {
-   "d": "2026-12-05",
-   "t": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "s": "TechCrunch"
-  },
-  {
-   "d": "2026-12-05",
-   "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "s": "The Verge"
   }
  ]
 }

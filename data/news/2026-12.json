@@ -1262,6 +1262,18 @@
    "t": "Go Contributions in the LLM Era",
    "u": "https://go.dev/blog/llm-era",
    "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "u": "https://jo3-l.dev/posts/chonky-sdk/",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "AI was cheap until we couldn't work without it",
+   "u": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "s": "Hacker News",
    "score": 2.4
   },
   {
@@ -1269,16 +1281,96 @@
    "u": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "s": "Google AI",
    "score": 2
+  }
+ ],
+ "2026-12-16": [
+  {
+   "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "s": "TechCrunch",
+   "score": 8
   },
   {
-   "t": "3 things we learned from 60 million AI interactions",
-   "u": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "s": "Google AI",
+   "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "s": "Ars Technica",
+   "score": 7
+  },
+  {
+   "t": "Google scraps plan to force schools to allow AI summaries to use search",
+   "u": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "s": "The Verge",
+   "score": 6
+  },
+  {
+   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "s": "Hacker News",
+   "score": 5.4
+  },
+  {
+   "t": "Advancing frontier cyber defense with Gemini Titanium",
+   "u": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "s": "Google DeepMind",
+   "score": 4
+  },
+  {
+   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "s": "Hacker News",
+   "score": 3.2
+  },
+  {
+   "t": "How Deutsche Telekom turns conversation into connection",
+   "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "How Brex is testing Daybreak to speed up security reviews",
+   "u": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "u": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "Photoshop and Lightroom will let you disable generative AI",
+   "u": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "s": "The Verge",
+   "score": 3
+  },
+  {
+   "t": "Opensky – Open-source alternative to OpenAI Skydive",
+   "u": "https://github.com/saadkamal/opensky",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "AI attack tools are making margin calls on tech debt",
+   "u": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "s": "Hacker News",
+   "score": 2.8
+  },
+  {
+   "t": "Bots have taken over the internet. The data confirms it",
+   "u": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "s": "MIT Technology Review",
    "score": 2
   },
   {
-   "t": "AI taught robots to think. Now they need to learn to move.",
-   "u": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "t": "Modernizing enterprise infrastructure for AI",
+   "u": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Making data security an advantage in the AI era",
+   "u": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
    "s": "MIT Technology Review",
    "score": 2
   }
