@@ -992,7 +992,7 @@
    "t": "Search smuggling: AI rigs its research to prove its point",
    "u": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 4.2
   },
   {
    "t": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
@@ -1007,6 +1007,12 @@
    "score": 3
   },
   {
+   "t": "OpenAI reportedly sees major revenue slowdown",
+   "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "s": "TechCrunch",
+   "score": 2.9
+  },
+  {
    "t": "Google may have paused its work with data labeling startup Mercor",
    "u": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "s": "TechCrunch",
@@ -1015,12 +1021,6 @@
   {
    "t": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
    "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "s": "TechCrunch",
-   "score": 2
-  },
-  {
-   "t": "OpenAI reportedly sees major revenue slowdown",
-   "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "s": "TechCrunch",
    "score": 2
   },
@@ -1113,6 +1113,12 @@
    "score": 5
   },
   {
+   "t": "Gemini Agent",
+   "u": "https://gemini.google/overview/agent/",
+   "s": "Hacker News",
+   "score": 4.5
+  },
+  {
    "t": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
    "u": "https://openai.com/index/norad-tracks-santa-2026",
    "s": "OpenAI",
@@ -1155,16 +1161,10 @@
    "score": 4
   },
   {
-   "t": "Gemini Agent",
-   "u": "https://gemini.google/overview/agent/",
-   "s": "Hacker News",
-   "score": 3.9
-  },
-  {
    "t": "Ask HN: How do you deal with AI anxiety?",
    "u": "https://news.ycombinator.com/item?id=50890747",
    "s": "Hacker News",
-   "score": 3.4
+   "score": 3.7
   },
   {
    "t": "Young viewers are losing interest in AI-made content",
@@ -1193,10 +1193,94 @@
  ],
  "2026-12-15": [
   {
-   "t": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-   "u": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "t": "How Gemini 4 is helping scientists accelerate their research",
+   "u": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "s": "Google DeepMind",
+   "score": 4
+  },
+  {
+   "t": "Gemini Decision 2: A frontier decision model",
+   "u": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "s": "Google DeepMind",
+   "score": 4
+  },
+  {
+   "t": "The judgement bubble",
+   "u": "https://openai.com/index/the-judgement-bubble",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Dynamic Weird Machine Programming",
+   "u": "https://openai.com/index/dynamic-weird-machine-programming",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "AI use is accelerating. So is the gap between companies.",
+   "u": "https://openai.com/index/enterprise-ai-in-2027",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "How Meesho lets AI clear low-risk pull requests",
+   "u": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Lyria 4: Evolving music generation into co-production",
+   "u": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "s": "Google DeepMind",
+   "score": 3
+  },
+  {
+   "t": "A more helpful creative agent in Google Flow",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "s": "Google AI",
+   "score": 3
+  },
+  {
+   "t": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "u": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
    "s": "TechCrunch",
-   "score": 1
+   "score": 3
+  },
+  {
+   "t": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "u": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "s": "Ars Technica",
+   "score": 3
+  },
+  {
+   "t": "Gemini Decision 2",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "Go Contributions in the LLM Era",
+   "u": "https://go.dev/blog/llm-era",
+   "s": "Hacker News",
+   "score": 2.4
+  },
+  {
+   "t": "How scientists really use AI, according to new data",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "s": "Google AI",
+   "score": 2
+  },
+  {
+   "t": "3 things we learned from 60 million AI interactions",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "s": "Google AI",
+   "score": 2
+  },
+  {
+   "t": "AI taught robots to think. Now they need to learn to move.",
+   "u": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "s": "MIT Technology Review",
+   "score": 2
   }
  ]
 }
