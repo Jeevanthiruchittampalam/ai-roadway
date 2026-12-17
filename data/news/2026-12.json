@@ -1300,7 +1300,7 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "s": "Hacker News",
-   "score": 6.4
+   "score": 6.5
   },
   {
    "t": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -1324,7 +1324,7 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "u": "https://github.com/saadkamal/opensky",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
   },
   {
    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -1345,14 +1345,14 @@
    "score": 4
   },
   {
-   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-   "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "s": "Hacker News",
-   "score": 3.3
-  },
-  {
    "t": "AI undermines decades of research on effective problem solving",
    "u": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "s": "Hacker News",
+   "score": 3.4
+  },
+  {
+   "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "s": "Hacker News",
    "score": 3.3
   },
@@ -1360,17 +1360,17 @@
    "t": "Allstate has been attacked almost continuously by AI tools",
    "u": "https://www.allstate.com/serviceupdate",
    "s": "Hacker News",
+   "score": 3.2
+  },
+  {
+   "t": "AI attack tools are making margin calls on tech debt",
+   "u": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "s": "Hacker News",
    "score": 3.1
   },
   {
    "t": "How Deutsche Telekom turns conversation into connection",
    "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "s": "OpenAI",
-   "score": 3
-  },
-  {
-   "t": "How Brex is testing Daybreak to speed up security reviews",
-   "u": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "s": "OpenAI",
    "score": 3
   }
@@ -1380,12 +1380,48 @@
    "t": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "u": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "s": "Hacker News",
-   "score": 3.1
+   "score": 3.2
+  },
+  {
+   "t": "Claude Conjectures",
+   "u": "https://www.anthropic.com/conjectures",
+   "s": "Hacker News",
+   "score": 3.2
   },
   {
    "t": "PerfectTed is making AI everyone’s advantage",
    "u": "https://openai.com/business/customer-stories/perfectted",
    "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Global post-election report",
+   "u": "https://openai.com/index/global-post-election-report",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Introducing EmbeddingGemma for Biomedicine",
+   "u": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "s": "Google AI",
+   "score": 3
+  },
+  {
+   "t": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "u": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "s": "Google AI",
+   "score": 3
+  },
+  {
+   "t": "Mistral takes aim at China’s open AI dominance with two new models",
+   "u": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
+   "t": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "u": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "s": "Wired",
    "score": 3
   },
   {
@@ -1413,46 +1449,22 @@
    "score": 2
   },
   {
-   "t": "How Higgsfield built a fast-growing business around AI video",
-   "u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "t": "Meta’s Muse wants to be the voice of your app",
+   "u": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
    "s": "TechCrunch",
-   "score": 1
+   "score": 2
   },
   {
-   "t": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "u": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "t": "Claude will now let you trigger tasks and write emails by voice",
+   "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "s": "TechCrunch",
-   "score": 1
+   "score": 2
   },
   {
-   "t": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "u": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "s": "The Verge",
-   "score": 1
-  },
-  {
-   "t": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "u": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "s": "The Verge",
-   "score": 1
-  },
-  {
-   "t": "Open models had a moment this year: Here's what you need to know about them.",
-   "u": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-   "s": "Ars Technica",
-   "score": 1
-  },
-  {
-   "t": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-   "u": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-   "s": "Wired",
-   "score": 1
-  },
-  {
-   "t": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-   "u": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-   "s": "Wired",
-   "score": 1
+   "t": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "u": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "s": "TechCrunch",
+   "score": 2
   }
  ]
 }
