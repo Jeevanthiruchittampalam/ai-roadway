@@ -1205,6 +1205,12 @@
    "score": 4
   },
   {
+   "t": "Go Contributions in the LLM Era",
+   "u": "https://go.dev/blog/llm-era",
+   "s": "Hacker News",
+   "score": 3.1
+  },
+  {
    "t": "The judgement bubble",
    "u": "https://openai.com/index/the-judgement-bubble",
    "s": "OpenAI",
@@ -1259,12 +1265,6 @@
    "score": 3
   },
   {
-   "t": "Go Contributions in the LLM Era",
-   "u": "https://go.dev/blog/llm-era",
-   "s": "Hacker News",
-   "score": 3
-  },
-  {
    "t": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
    "u": "https://jo3-l.dev/posts/chonky-sdk/",
    "s": "Hacker News",
@@ -1274,7 +1274,7 @@
    "t": "AI was cheap until we couldn't work without it",
    "u": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
    "s": "Hacker News",
-   "score": 2.4
+   "score": 2.6
   },
   {
    "t": "How scientists really use AI, according to new data",
@@ -1297,28 +1297,58 @@
    "score": 7
   },
   {
+   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "s": "Hacker News",
+   "score": 6.3
+  },
+  {
    "t": "Google scraps plan to force schools to allow AI summaries to use search",
    "u": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "s": "The Verge",
    "score": 6
   },
   {
-   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "s": "Hacker News",
-   "score": 5.4
-  },
-  {
    "t": "Advancing frontier cyber defense with Gemini Titanium",
    "u": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "s": "Google DeepMind",
+   "score": 6
+  },
+  {
+   "t": "Google launches Titanium, its first dedicated frontier cyber model",
+   "u": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "s": "TechCrunch",
+   "score": 6
+  },
+  {
+   "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "u": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "s": "Google DeepMind",
    "score": 4
+  },
+  {
+   "t": "Muse arrives on Meta AI glasses in the US",
+   "u": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "You can talk to Muse on Meta’s AI smart glasses now",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "s": "The Verge",
+   "score": 4
+  },
+  {
+   "t": "Opensky – Open-source alternative to OpenAI Skydive",
+   "u": "https://github.com/saadkamal/opensky",
+   "s": "Hacker News",
+   "score": 3.9
   },
   {
    "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
    "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.3
   },
   {
    "t": "How Deutsche Telekom turns conversation into connection",
@@ -1343,36 +1373,26 @@
    "u": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
    "s": "The Verge",
    "score": 3
-  },
+  }
+ ],
+ "2026-12-17": [
   {
-   "t": "Opensky – Open-source alternative to OpenAI Skydive",
-   "u": "https://github.com/saadkamal/opensky",
-   "s": "Hacker News",
-   "score": 3
-  },
-  {
-   "t": "AI attack tools are making margin calls on tech debt",
-   "u": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "s": "Hacker News",
-   "score": 2.8
-  },
-  {
-   "t": "Bots have taken over the internet. The data confirms it",
-   "u": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "s": "MIT Technology Review",
+   "t": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "u": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "s": "TechCrunch",
    "score": 2
   },
   {
-   "t": "Modernizing enterprise infrastructure for AI",
-   "u": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "s": "MIT Technology Review",
+   "t": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "u": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "s": "TechCrunch",
    "score": 2
   },
   {
-   "t": "Making data security an advantage in the AI era",
-   "u": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "s": "MIT Technology Review",
-   "score": 2
+   "t": "How Higgsfield built a fast-growing business around AI video",
+   "u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "s": "TechCrunch",
+   "score": 1
   }
  ]
 }
