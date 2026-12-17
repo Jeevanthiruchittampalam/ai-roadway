@@ -1300,7 +1300,7 @@
    "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
    "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "s": "Hacker News",
-   "score": 6.3
+   "score": 6.4
   },
   {
    "t": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -1321,6 +1321,12 @@
    "score": 6
   },
   {
+   "t": "Opensky – Open-source alternative to OpenAI Skydive",
+   "u": "https://github.com/saadkamal/opensky",
+   "s": "Hacker News",
+   "score": 4.3
+  },
+  {
    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "u": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "s": "Google DeepMind",
@@ -1339,16 +1345,22 @@
    "score": 4
   },
   {
-   "t": "Opensky – Open-source alternative to OpenAI Skydive",
-   "u": "https://github.com/saadkamal/opensky",
-   "s": "Hacker News",
-   "score": 3.9
-  },
-  {
    "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
    "u": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
    "s": "Hacker News",
    "score": 3.3
+  },
+  {
+   "t": "AI undermines decades of research on effective problem solving",
+   "u": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "s": "Hacker News",
+   "score": 3.3
+  },
+  {
+   "t": "Allstate has been attacked almost continuously by AI tools",
+   "u": "https://www.allstate.com/serviceupdate",
+   "s": "Hacker News",
+   "score": 3.1
   },
   {
    "t": "How Deutsche Telekom turns conversation into connection",
@@ -1361,21 +1373,21 @@
    "u": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "s": "OpenAI",
    "score": 3
-  },
-  {
-   "t": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "u": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "s": "TechCrunch",
-   "score": 3
-  },
-  {
-   "t": "Photoshop and Lightroom will let you disable generative AI",
-   "u": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "s": "The Verge",
-   "score": 3
   }
  ],
  "2026-12-17": [
+  {
+   "t": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "u": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "s": "Hacker News",
+   "score": 3.1
+  },
+  {
+   "t": "PerfectTed is making AI everyone’s advantage",
+   "u": "https://openai.com/business/customer-stories/perfectted",
+   "s": "OpenAI",
+   "score": 3
+  },
   {
    "t": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
    "u": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -1389,9 +1401,57 @@
    "score": 2
   },
   {
+   "t": "What artists taught us about creative tools in 2026",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "s": "Google AI",
+   "score": 2
+  },
+  {
+   "t": "These 10 charts show what changed in AI in 2026",
+   "u": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
    "t": "How Higgsfield built a fast-growing business around AI video",
    "u": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
    "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "u": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "u": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "u": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Open models had a moment this year: Here's what you need to know about them.",
+   "u": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "s": "Ars Technica",
+   "score": 1
+  },
+  {
+   "t": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+   "u": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+   "u": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+   "s": "Wired",
    "score": 1
   }
  ]
