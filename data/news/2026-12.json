@@ -1345,10 +1345,16 @@
    "score": 4
   },
   {
+   "t": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+   "u": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+   "s": "Wired",
+   "score": 4
+  },
+  {
    "t": "AI undermines decades of research on effective problem solving",
    "u": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
    "s": "Hacker News",
-   "score": 3.4
+   "score": 3.5
   },
   {
    "t": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
@@ -1367,26 +1373,20 @@
    "u": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "s": "Hacker News",
    "score": 3.1
-  },
-  {
-   "t": "How Deutsche Telekom turns conversation into connection",
-   "u": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "s": "OpenAI",
-   "score": 3
   }
  ],
  "2026-12-17": [
   {
-   "t": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-   "u": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "s": "Hacker News",
-   "score": 3.2
-  },
-  {
    "t": "Claude Conjectures",
    "u": "https://www.anthropic.com/conjectures",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 4.2
+  },
+  {
+   "t": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "u": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "s": "Hacker News",
+   "score": 3.3
   },
   {
    "t": "PerfectTed is making AI everyone’s advantage",
@@ -1425,6 +1425,12 @@
    "score": 3
   },
   {
+   "t": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "u": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
    "t": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
    "u": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
    "s": "TechCrunch",
@@ -1459,12 +1465,26 @@
    "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "s": "TechCrunch",
    "score": 2
+  }
+ ],
+ "2026-12-18": [
+  {
+   "t": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "s": "The Verge",
+   "score": 5
   },
   {
-   "t": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "u": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "t": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "u": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "s": "TechCrunch",
-   "score": 2
+   "score": 3
+  },
+  {
+   "t": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "u": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "s": "TechCrunch",
+   "score": 1
   }
  ]
 }
