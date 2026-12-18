@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:59:00.296Z",
+ "updated": "2026-12-18T20:30:00.713Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -19,6 +19,12 @@
    "s": "TechCrunch"
   },
   {
+   "d": "2026-12-18",
+   "t": "Introducing GPT-Live-1.2 with full-duplex video",
+   "u": "https://openai.com/index/introducing-gpt-live-1-2",
+   "s": "OpenAI"
+  },
+  {
    "d": "2026-12-16",
    "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
    "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
@@ -29,12 +35,6 @@
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "s": "OpenAI"
-  },
-  {
-   "d": "2026-12-08",
-   "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "s": "Ars Technica"
   }
  ]
 }
