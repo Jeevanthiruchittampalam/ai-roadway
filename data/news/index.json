@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:07:08.551Z",
+ "updated": "2026-12-19T19:49:29.569Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -25,16 +25,16 @@
    "s": "Ars Technica"
   },
   {
+   "d": "2026-12-19",
+   "t": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "u": "https://twitter.com/mark_k/status/2134189805395120497",
+   "s": "Hacker News"
+  },
+  {
    "d": "2026-12-08",
    "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
    "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
    "s": "Ars Technica"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "s": "Hacker News"
   }
  ]
 }
