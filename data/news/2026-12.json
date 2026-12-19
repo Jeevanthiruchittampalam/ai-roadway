@@ -1164,7 +1164,7 @@
    "t": "Ask HN: How do you deal with AI anxiety?",
    "u": "https://news.ycombinator.com/item?id=50890747",
    "s": "Hacker News",
-   "score": 3.7
+   "score": 3.8
   },
   {
    "t": "Young viewers are losing interest in AI-made content",
@@ -1478,7 +1478,7 @@
    "t": "GPT‑Live‑1.2 with full-duplex video",
    "u": "https://openai.com/index/introducing-gpt-live-1-2/",
    "s": "Hacker News",
-   "score": 5.7
+   "score": 5.8
   },
   {
    "t": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -1496,7 +1496,7 @@
    "t": "Anthropic's Rattle Language",
    "u": "https://github.com/anthropics/rattle",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 4.9
   },
   {
    "t": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -1508,11 +1508,17 @@
    "t": "Three bugs in Anthropic's verified Rattle parser",
    "u": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "s": "Hacker News",
-   "score": 3.5
+   "score": 4
   },
   {
    "t": "Open-source ~30 MB Go alternative to OpenAI Skydive",
    "u": "https://github.com/web-casa/divemakeup",
+   "s": "Hacker News",
+   "score": 3.2
+  },
+  {
+   "t": "Lies, Damned Lies, and AI Benchmarks",
+   "u": "https://hamel.dev/blog/posts/benchmarks/",
    "s": "Hacker News",
    "score": 3.1
   },
@@ -1547,12 +1553,6 @@
    "score": 3
   },
   {
-   "t": "Lies, Damned Lies, and AI Benchmarks",
-   "u": "https://hamel.dev/blog/posts/benchmarks/",
-   "s": "Hacker News",
-   "score": 3
-  },
-  {
    "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "s": "OpenAI",
@@ -1564,7 +1564,31 @@
    "t": "Expanding our safeguards on AI research",
    "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "s": "Hacker News",
-   "score": 1.8
+   "score": 3.4
+  },
+  {
+   "t": "Of course AI can’t make GTA VI",
+   "u": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Our favorite Installer things of 2026",
+   "u": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "u": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "u": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
