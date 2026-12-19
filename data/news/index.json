@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-18T20:30:00.713Z",
+ "updated": "2026-12-19T05:05:02.591Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
   "2026-12"
  ],
  "big": {
-  "d": "2026-12-05",
-  "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "u": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "s": "Hacker News"
+  "d": "2026-12-16",
+  "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "s": "TechCrunch"
  },
  "runnersUp": [
-  {
-   "d": "2026-12-16",
-   "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "s": "TechCrunch"
-  },
   {
    "d": "2026-12-18",
    "t": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -31,10 +25,16 @@
    "s": "Ars Technica"
   },
   {
-   "d": "2026-12-05",
-   "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "u": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "s": "OpenAI"
+   "d": "2026-12-08",
+   "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+   "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+   "s": "Ars Technica"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "u": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "s": "Hacker News"
   }
  ]
 }
