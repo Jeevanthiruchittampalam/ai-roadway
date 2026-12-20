@@ -1274,7 +1274,7 @@
    "t": "AI was cheap until we couldn't work without it",
    "u": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
    "s": "Hacker News",
-   "score": 2.6
+   "score": 2.7
   },
   {
    "t": "How scientists really use AI, according to new data",
@@ -1481,6 +1481,12 @@
    "score": 5.9
   },
   {
+   "t": "Gemini Helium",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "s": "Hacker News",
+   "score": 5.3
+  },
+  {
    "t": "Anthropic's Rattle Language",
    "u": "https://github.com/anthropics/rattle",
    "s": "Hacker News",
@@ -1551,12 +1557,6 @@
    "u": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "s": "Google AI",
    "score": 3
-  },
-  {
-   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "u": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "s": "OpenAI",
-   "score": 3
   }
  ],
  "2026-12-19": [
@@ -1570,25 +1570,25 @@
    "t": "Don't pay Claude API rates",
    "u": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 5.4
   },
   {
    "t": "Expanding our safeguards on AI research",
    "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 4.2
   },
   {
    "t": "Former employees say OpenAI and Anthropic prioritized winning over safety",
    "u": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "s": "Hacker News",
-   "score": 3.3
+   "score": 3.4
   },
   {
    "t": "Cancel Claude and Keep AI Research Open",
    "u": "https://dumpclaude.com/",
    "s": "Hacker News",
-   "score": 3
+   "score": 3.1
   },
   {
    "t": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -1631,6 +1631,26 @@
    "u": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
    "s": "TechCrunch",
    "score": 1
+  }
+ ],
+ "2026-12-20": [
+  {
+   "t": "Block Anthropic traffic from your websites",
+   "u": "https://github.com/LEXUGE/robotic",
+   "s": "Hacker News",
+   "score": 3.6
+  },
+  {
+   "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "u": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "s": "Wired",
+   "score": 2
   }
  ]
 }
