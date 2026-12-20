@@ -930,7 +930,7 @@
    "t": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "u": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
    "s": "Hacker News",
-   "score": 4.9
+   "score": 5
   },
   {
    "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
@@ -1193,6 +1193,12 @@
  ],
  "2026-12-15": [
   {
+   "t": "Gemini Decision 2",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "s": "Hacker News",
+   "score": 4.5
+  },
+  {
    "t": "How Gemini 4 is helping scientists accelerate their research",
    "u": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "s": "Google DeepMind",
@@ -1256,12 +1262,6 @@
    "t": "Google announces Lyria 4 music AI with more \"creative control\"",
    "u": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
    "s": "Ars Technica",
-   "score": 3
-  },
-  {
-   "t": "Gemini Decision 2",
-   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "s": "Hacker News",
    "score": 3
   },
   {
@@ -1484,7 +1484,7 @@
    "t": "Anthropic's Rattle Language",
    "u": "https://github.com/anthropics/rattle",
    "s": "Hacker News",
-   "score": 5.1
+   "score": 5.2
   },
   {
    "t": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -1502,7 +1502,7 @@
    "t": "Three bugs in Anthropic's verified Rattle parser",
    "u": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
    "s": "Hacker News",
-   "score": 4.2
+   "score": 4.3
   },
   {
    "t": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -1567,16 +1567,34 @@
    "score": 6
   },
   {
+   "t": "Don't pay Claude API rates",
+   "u": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "s": "Hacker News",
+   "score": 4.3
+  },
+  {
    "t": "Expanding our safeguards on AI research",
    "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "s": "Hacker News",
-   "score": 3.7
+   "score": 4.1
   },
   {
    "t": "Former employees say OpenAI and Anthropic prioritized winning over safety",
    "u": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.3
+  },
+  {
+   "t": "Cancel Claude and Keep AI Research Open",
+   "u": "https://dumpclaude.com/",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "u": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "s": "TechCrunch",
+   "score": 2
   },
   {
    "t": "Of course AI can’t make GTA VI",
@@ -1606,6 +1624,12 @@
    "t": "The year AI got better, and the backlash got worse",
    "u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
    "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "u": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "s": "TechCrunch",
    "score": 1
   }
  ]
