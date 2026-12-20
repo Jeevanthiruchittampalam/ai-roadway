@@ -1392,7 +1392,7 @@
    "t": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "u": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
    "s": "Hacker News",
-   "score": 3.3
+   "score": 3.4
   },
   {
    "t": "PerfectTed is making AI everyone’s advantage",
@@ -1570,7 +1570,7 @@
    "t": "Don't pay Claude API rates",
    "u": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "s": "Hacker News",
-   "score": 5.4
+   "score": 5.8
   },
   {
    "t": "Expanding our safeguards on AI research",
@@ -1638,7 +1638,7 @@
    "t": "Block Anthropic traffic from your websites",
    "u": "https://github.com/LEXUGE/robotic",
    "s": "Hacker News",
-   "score": 3.6
+   "score": 6
   },
   {
    "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -1651,6 +1651,18 @@
    "u": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
    "s": "Wired",
    "score": 2
+  },
+  {
+   "t": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "u": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "u": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "s": "TechCrunch",
+   "score": 1
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:30:21.755Z",
+ "updated": "2026-12-20T20:00:55.236Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -19,6 +19,12 @@
    "s": "OpenAI"
   },
   {
+   "d": "2026-12-20",
+   "t": "Block Anthropic traffic from your websites",
+   "u": "https://github.com/LEXUGE/robotic",
+   "s": "Hacker News"
+  },
+  {
    "d": "2026-12-16",
    "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
    "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
@@ -29,12 +35,6 @@
    "t": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "u": "https://twitter.com/mark_k/status/2134189805395120497",
    "s": "Hacker News"
-  },
-  {
-   "d": "2026-12-08",
-   "t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "u": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-   "s": "Ars Technica"
   }
  ]
 }
