@@ -1330,7 +1330,7 @@
    "t": "Opensky – Open-source alternative to OpenAI Skydive",
    "u": "https://github.com/saadkamal/opensky",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 4.5
   },
   {
    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -1570,7 +1570,7 @@
    "t": "Don't pay Claude API rates",
    "u": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "s": "Hacker News",
-   "score": 5.8
+   "score": 5.9
   },
   {
    "t": "Expanding our safeguards on AI research",
@@ -1641,6 +1641,12 @@
    "score": 6
   },
   {
+   "t": "Goodbye, Anthropic",
+   "u": "https://verne.sh/goodbye-anthropic/",
+   "s": "Hacker News",
+   "score": 5.3
+  },
+  {
    "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
    "s": "The Verge",
@@ -1653,6 +1659,12 @@
    "score": 2
   },
   {
+   "t": "US Senate passes new chip export controls",
+   "u": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
    "t": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "u": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
    "s": "TechCrunch",
@@ -1661,6 +1673,44 @@
   {
    "t": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
    "u": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "‘Dune’ director says ‘there’s no AI in the film’",
+   "u": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "s": "TechCrunch",
+   "score": 1
+  }
+ ],
+ "2026-12-21": [
+  {
+   "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "u": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "s": "Hacker News",
+   "score": 4.6
+  },
+  {
+   "t": "Anthropic's developer backlash has officially broken a GitHub record",
+   "u": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "s": "Hacker News",
+   "score": 4.5
+  },
+  {
+   "t": "Anthropic to block Claude from being used to pretrain new AI models",
+   "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "s": "Hacker News",
+   "score": 4.1
+  },
+  {
+   "t": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "u": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
    "s": "TechCrunch",
    "score": 1
   }
