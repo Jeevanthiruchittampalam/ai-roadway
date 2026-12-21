@@ -1576,7 +1576,7 @@
    "t": "Expanding our safeguards on AI research",
    "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "s": "Hacker News",
-   "score": 4.2
+   "score": 4.3
   },
   {
    "t": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -1588,7 +1588,7 @@
    "t": "Cancel Claude and Keep AI Research Open",
    "u": "https://dumpclaude.com/",
    "s": "Hacker News",
-   "score": 3.1
+   "score": 3.2
   },
   {
    "t": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -1644,7 +1644,7 @@
    "t": "Goodbye, Anthropic",
    "u": "https://verne.sh/goodbye-anthropic/",
    "s": "Hacker News",
-   "score": 5.3
+   "score": 6
   },
   {
    "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -1688,19 +1688,73 @@
    "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
    "u": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
    "s": "Hacker News",
-   "score": 4.6
+   "score": 5.4
   },
   {
    "t": "Anthropic's developer backlash has officially broken a GitHub record",
    "u": "https://twitter.com/hanoverr56/status/2134663585133412667",
    "s": "Hacker News",
-   "score": 4.5
+   "score": 5.2
   },
   {
    "t": "Anthropic to block Claude from being used to pretrain new AI models",
    "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 5.2
+  },
+  {
+   "t": "Introducing OpenAI Voyager",
+   "u": "https://openai.com/index/voyager",
+   "s": "OpenAI",
+   "score": 5
+  },
+  {
+   "t": "Instinct is the first AI agent given access to Amazon listings",
+   "u": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "s": "The Verge",
+   "score": 5
+  },
+  {
+   "t": "I hope Anthropic don’t bring an end to our luck",
+   "u": "https://simmsreeve.com/blog/lucky/",
+   "s": "Hacker News",
+   "score": 4.9
+  },
+  {
+   "t": "GPT-Ada helps physicists make progress on decades-old problems",
+   "u": "https://openai.com/index/gpt-ada-physics",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "u": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "s": "TechCrunch",
+   "score": 4
+  },
+  {
+   "t": "OpenAI Voyager",
+   "u": "https://openai.com/index/voyager/",
+   "s": "Hacker News",
+   "score": 3.5
+  },
+  {
+   "t": "Anthropic designed Rattle to prevent ML research",
+   "u": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "s": "Hacker News",
+   "score": 3.2
+  },
+  {
+   "t": "The next generation of game development",
+   "u": "https://openai.com/index/next-generation-game-development",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "u": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "s": "Hacker News",
+   "score": 2.2
   },
   {
    "t": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -1709,10 +1763,16 @@
    "score": 2
   },
   {
-   "t": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "u": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "t": "Proton takes on Google Translate with a privacy-focused translation service",
+   "u": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
    "s": "TechCrunch",
-   "score": 1
+   "score": 2
+  },
+  {
+   "t": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "u": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "s": "TechCrunch",
+   "score": 2
   }
  ]
 }

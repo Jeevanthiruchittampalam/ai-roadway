@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:32:35.786Z",
+ "updated": "2026-12-21T17:53:13.410Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -25,16 +25,16 @@
    "s": "Hacker News"
   },
   {
+   "d": "2026-12-20",
+   "t": "Goodbye, Anthropic",
+   "u": "https://verne.sh/goodbye-anthropic/",
+   "s": "Hacker News"
+  },
+  {
    "d": "2026-12-16",
    "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
    "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
    "s": "Ars Technica"
-  },
-  {
-   "d": "2026-12-19",
-   "t": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "u": "https://twitter.com/mark_k/status/2134189805395120497",
-   "s": "Hacker News"
   }
  ]
 }
