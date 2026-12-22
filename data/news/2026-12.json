@@ -1688,7 +1688,7 @@
    "t": "I hope Anthropic don’t bring an end to our luck",
    "u": "https://simmsreeve.com/blog/lucky/",
    "s": "Hacker News",
-   "score": 5.5
+   "score": 5.6
   },
   {
    "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -1736,7 +1736,13 @@
    "t": "OpenAI Voyager",
    "u": "https://openai.com/index/voyager/",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 4.5
+  },
+  {
+   "t": "Upload your agent logs to accelerate open-source LLM research",
+   "u": "https://commontraces.org/",
+   "s": "Hacker News",
+   "score": 4.5
   },
   {
    "t": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -1757,12 +1763,6 @@
    "score": 4
   },
   {
-   "t": "Upload your agent logs to accelerate open-source LLM research",
-   "u": "https://commontraces.org/",
-   "s": "Hacker News",
-   "score": 3.5
-  },
-  {
    "t": "Anthropic designed Rattle to prevent ML research",
    "u": "https://twitter.com/macintogdev/status/2134722652149358923",
    "s": "Hacker News",
@@ -1780,11 +1780,35 @@
    "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "s": "Hacker News",
-   "score": 6.2
+   "score": 7.5
   },
   {
    "t": "DeepSeek prices may be causing Anthropic to influence government regulations",
    "u": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "s": "Hacker News",
+   "score": 7
+  },
+  {
+   "t": "I'm canceling my Anthropic Max subscription",
+   "u": "https://news.ycombinator.com/item?id=51002983",
+   "s": "Hacker News",
+   "score": 5.9
+  },
+  {
+   "t": "Ask HN: Where did you move to from Claude Code",
+   "u": "https://news.ycombinator.com/item?id=51002896",
+   "s": "Hacker News",
+   "score": 5.2
+  },
+  {
+   "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "u": "https://news.ycombinator.com/item?id=51000903",
+   "s": "Hacker News",
+   "score": 4.8
+  },
+  {
+   "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "u": "https://news.ycombinator.com/item?id=51004044",
    "s": "Hacker News",
    "score": 4.6
   },
@@ -1792,13 +1816,55 @@
    "t": "Sitting Congress members have ties to Anthropic",
    "u": "https://kevinnbass.github.io/anthropic-network-money-congress/",
    "s": "Hacker News",
-   "score": 3.9
+   "score": 4.1
   },
   {
-   "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-   "u": "https://news.ycombinator.com/item?id=51000903",
-   "s": "Hacker News",
-   "score": 2.9
+   "t": "Opening an OpenAI Office in Canada",
+   "u": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "Bringing real-time security oversight to AI agents",
+   "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "s": "Google DeepMind",
+   "score": 3
+  },
+  {
+   "t": "AI in science: 5 existential questions, answered",
+   "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "u": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "Meta Muses can now talk to each other",
+   "u": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "u": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Are we in the middle of the next crypto war?",
+   "u": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "s": "TechCrunch",
+   "score": 1
   }
  ]
 }

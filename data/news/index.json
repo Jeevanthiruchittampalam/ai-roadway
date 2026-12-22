@@ -1,21 +1,33 @@
 {
- "updated": "2026-12-22T06:40:22.974Z",
+ "updated": "2026-12-22T15:50:51.918Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
   "2026-12"
  ],
  "big": {
-  "d": "2026-12-16",
-  "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
-  "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-  "s": "TechCrunch"
+  "d": "2026-12-22",
+  "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "s": "Hacker News"
  },
  "runnersUp": [
   {
    "d": "2026-12-22",
-   "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "t": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "u": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "s": "Hacker News"
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "s": "TechCrunch"
+  },
+  {
+   "d": "2026-12-22",
+   "t": "I'm canceling my Anthropic Max subscription",
+   "u": "https://news.ycombinator.com/item?id=51002983",
    "s": "Hacker News"
   },
   {
@@ -23,18 +35,6 @@
    "t": "Introducing GPT-Live-1.2 with full-duplex video",
    "u": "https://openai.com/index/introducing-gpt-live-1-2",
    "s": "OpenAI"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "Block Anthropic traffic from your websites",
-   "u": "https://github.com/LEXUGE/robotic",
-   "s": "Hacker News"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "Goodbye, Anthropic",
-   "u": "https://verne.sh/goodbye-anthropic/",
-   "s": "Hacker News"
   }
  ]
 }
