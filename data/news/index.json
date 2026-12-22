@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:50:51.918Z",
+ "updated": "2026-12-22T21:26:18.100Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -31,10 +31,10 @@
    "s": "Hacker News"
   },
   {
-   "d": "2026-12-18",
-   "t": "Introducing GPT-Live-1.2 with full-duplex video",
-   "u": "https://openai.com/index/introducing-gpt-live-1-2",
-   "s": "OpenAI"
+   "d": "2026-12-22",
+   "t": "Ask HN: Where did you move to from Claude Code",
+   "u": "https://news.ycombinator.com/item?id=51002896",
+   "s": "Hacker News"
   }
  ]
 }

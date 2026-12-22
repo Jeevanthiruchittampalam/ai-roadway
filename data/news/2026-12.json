@@ -1688,7 +1688,7 @@
    "t": "I hope Anthropic don’t bring an end to our luck",
    "u": "https://simmsreeve.com/blog/lucky/",
    "s": "Hacker News",
-   "score": 5.6
+   "score": 5.7
   },
   {
    "t": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -1733,14 +1733,14 @@
    "score": 5
   },
   {
-   "t": "OpenAI Voyager",
-   "u": "https://openai.com/index/voyager/",
-   "s": "Hacker News",
-   "score": 4.5
-  },
-  {
    "t": "Upload your agent logs to accelerate open-source LLM research",
    "u": "https://commontraces.org/",
+   "s": "Hacker News",
+   "score": 4.7
+  },
+  {
+   "t": "OpenAI Voyager",
+   "u": "https://openai.com/index/voyager/",
    "s": "Hacker News",
    "score": 4.5
   },
@@ -1780,7 +1780,7 @@
    "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "s": "Hacker News",
-   "score": 7.5
+   "score": 7.8
   },
   {
    "t": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -1792,25 +1792,37 @@
    "t": "I'm canceling my Anthropic Max subscription",
    "u": "https://news.ycombinator.com/item?id=51002983",
    "s": "Hacker News",
-   "score": 5.9
+   "score": 6
   },
   {
    "t": "Ask HN: Where did you move to from Claude Code",
    "u": "https://news.ycombinator.com/item?id=51002896",
    "s": "Hacker News",
-   "score": 5.2
+   "score": 6
   },
   {
    "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
    "u": "https://news.ycombinator.com/item?id=51000903",
    "s": "Hacker News",
-   "score": 4.8
+   "score": 5.3
   },
   {
    "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
    "u": "https://news.ycombinator.com/item?id=51004044",
    "s": "Hacker News",
-   "score": 4.6
+   "score": 5
+  },
+  {
+   "t": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "u": "https://mistral.ai/news/mistral-discovery/",
+   "s": "Hacker News",
+   "score": 5
+  },
+  {
+   "t": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "u": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "s": "Hacker News",
+   "score": 4.9
   },
   {
    "t": "Sitting Congress members have ties to Anthropic",
@@ -1825,46 +1837,34 @@
    "score": 4
   },
   {
+   "t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "u": "https://openai.com/index/chatgpt-financial-services-updates",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "An update on OpenAI’s approach to safety cases",
+   "u": "https://openai.com/index/openai-safety-cases-update",
+   "s": "OpenAI",
+   "score": 4
+  },
+  {
+   "t": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "u": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "s": "Wired",
+   "score": 4
+  },
+  {
+   "t": "Ask HN: Are you going to stop using Claude at work?",
+   "u": "https://news.ycombinator.com/item?id=51010756",
+   "s": "Hacker News",
+   "score": 3.7
+  },
+  {
    "t": "Bringing real-time security oversight to AI agents",
    "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "s": "Google DeepMind",
    "score": 3
-  },
-  {
-   "t": "AI in science: 5 existential questions, answered",
-   "u": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "s": "MIT Technology Review",
-   "score": 2
-  },
-  {
-   "t": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "u": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "s": "TechCrunch",
-   "score": 2
-  },
-  {
-   "t": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "u": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "s": "The Verge",
-   "score": 2
-  },
-  {
-   "t": "Meta Muses can now talk to each other",
-   "u": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "s": "The Verge",
-   "score": 2
-  },
-  {
-   "t": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "u": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "s": "TechCrunch",
-   "score": 1
-  },
-  {
-   "t": "Are we in the middle of the next crypto war?",
-   "u": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "s": "TechCrunch",
-   "score": 1
   }
  ]
 }
