@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:53:13.410Z",
+ "updated": "2026-12-22T06:40:22.974Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -12,6 +12,12 @@
   "s": "TechCrunch"
  },
  "runnersUp": [
+  {
+   "d": "2026-12-22",
+   "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "s": "Hacker News"
+  },
   {
    "d": "2026-12-18",
    "t": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -29,12 +35,6 @@
    "t": "Goodbye, Anthropic",
    "u": "https://verne.sh/goodbye-anthropic/",
    "s": "Hacker News"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "s": "Ars Technica"
   }
  ]
 }
