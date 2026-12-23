@@ -1700,7 +1700,7 @@
    "t": "Anthropic's developer backlash has officially broken a GitHub record",
    "u": "https://twitter.com/hanoverr56/status/2134663585133412667",
    "s": "Hacker News",
-   "score": 5.3
+   "score": 5.4
   },
   {
    "t": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -1766,7 +1766,7 @@
    "t": "Anthropic designed Rattle to prevent ML research",
    "u": "https://twitter.com/macintogdev/status/2134722652149358923",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.3
   },
   {
    "t": "The next generation of game development",
@@ -1780,7 +1780,7 @@
    "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "s": "Hacker News",
-   "score": 7.8
+   "score": 7.9
   },
   {
    "t": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -1828,7 +1828,7 @@
    "t": "Google got Gemini back to the frontier",
    "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "s": "Hacker News",
-   "score": 4.8
+   "score": 4.9
   },
   {
    "t": "Sitting Congress members have ties to Anthropic",
@@ -1872,7 +1872,13 @@
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "u": "https://news.ycombinator.com/item?id=51016411",
    "s": "Hacker News",
-   "score": 3.8
+   "score": 4.2
+  },
+  {
+   "t": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "u": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "s": "Hacker News",
+   "score": 4.2
   },
   {
    "t": "Friend’s AI pendant is now $999 per month",
@@ -1884,7 +1890,25 @@
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "u": "https://news.ycombinator.com/item?id=51020354",
    "s": "Hacker News",
-   "score": 2.3
+   "score": 3
+  },
+  {
+   "t": "Animating worlds",
+   "u": "https://openai.com/index/animating-worlds",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Tell HN: Anthropic doesn't need you forever",
+   "u": "https://news.ycombinator.com/item?id=51025030",
+   "s": "Hacker News",
+   "score": 2.9
+  },
+  {
+   "t": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "u": "https://github.com/erfanzar/inferrex",
+   "s": "Hacker News",
+   "score": 2.1
   },
   {
    "t": "Meta is glasslighting me on smart glasses privacy",
@@ -1893,28 +1917,46 @@
    "score": 2
   },
   {
-   "t": "No human in the loop",
-   "u": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "t": "See the data behind our investigation of deaths at the border",
+   "u": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
    "s": "The Verge",
-   "score": 1
+   "score": 2
   },
   {
-   "t": "This $99 phone has a vibe-codable OS",
-   "u": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "t": "Claude is refusing to do a ton of math now",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "s": "The Verge",
-   "score": 1
+   "score": 2
   },
   {
-   "t": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-   "u": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "s": "Wired",
-   "score": 1
+   "t": "US AI regulations, from principles to (a lack of) actions",
+   "u": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "s": "Ars Technica",
+   "score": 2
   },
   {
-   "t": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-   "u": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-   "s": "Wired",
-   "score": 1
+   "t": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "s": "Hacker News",
+   "score": 1.9
   }
  ]
 }
