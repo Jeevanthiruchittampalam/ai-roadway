@@ -1742,7 +1742,7 @@
    "t": "OpenAI Voyager",
    "u": "https://openai.com/index/voyager/",
    "s": "Hacker News",
-   "score": 4.5
+   "score": 4.6
   },
   {
    "t": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -1804,7 +1804,7 @@
    "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
    "u": "https://news.ycombinator.com/item?id=51000903",
    "s": "Hacker News",
-   "score": 5.3
+   "score": 5.4
   },
   {
    "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
@@ -1823,6 +1823,12 @@
    "u": "https://www.garygitton.com/notes/rattle-lineage-audit",
    "s": "Hacker News",
    "score": 4.9
+  },
+  {
+   "t": "Google got Gemini back to the frontier",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "s": "Hacker News",
+   "score": 4.4
   },
   {
    "t": "Sitting Congress members have ties to Anthropic",
@@ -1858,13 +1864,15 @@
    "t": "Ask HN: Are you going to stop using Claude at work?",
    "u": "https://news.ycombinator.com/item?id=51010756",
    "s": "Hacker News",
-   "score": 3.7
-  },
+   "score": 4
+  }
+ ],
+ "2026-12-23": [
   {
-   "t": "Bringing real-time security oversight to AI agents",
-   "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "s": "Google DeepMind",
-   "score": 3
+   "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "u": "https://news.ycombinator.com/item?id=51016411",
+   "s": "Hacker News",
+   "score": 2.3
   }
  ]
 }
