@@ -1872,7 +1872,7 @@
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "u": "https://news.ycombinator.com/item?id=51016411",
    "s": "Hacker News",
-   "score": 4.2
+   "score": 4.3
   },
   {
    "t": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -1881,15 +1881,21 @@
    "score": 4.2
   },
   {
-   "t": "Friend’s AI pendant is now $999 per month",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-   "s": "The Verge",
-   "score": 3
+   "t": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "u": "https://news.ycombinator.com/item?id=51027707",
+   "s": "Hacker News",
+   "score": 4.1
   },
   {
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "u": "https://news.ycombinator.com/item?id=51020354",
    "s": "Hacker News",
+   "score": 3.1
+  },
+  {
+   "t": "Friend’s AI pendant is now $999 per month",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "s": "The Verge",
    "score": 3
   },
   {
@@ -1902,13 +1908,31 @@
    "t": "Tell HN: Anthropic doesn't need you forever",
    "u": "https://news.ycombinator.com/item?id=51025030",
    "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "A Sonnet for Another Machine",
+   "u": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "s": "OpenAI",
+   "score": 3
+  },
+  {
+   "t": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "s": "Hacker News",
    "score": 2.9
+  },
+  {
+   "t": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "s": "Hacker News",
+   "score": 2.6
   },
   {
    "t": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "u": "https://github.com/erfanzar/inferrex",
    "s": "Hacker News",
-   "score": 2.1
+   "score": 2.3
   },
   {
    "t": "Meta is glasslighting me on smart glasses privacy",
@@ -1933,30 +1957,6 @@
    "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "s": "TechCrunch",
    "score": 2
-  },
-  {
-   "t": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "s": "The Verge",
-   "score": 2
-  },
-  {
-   "t": "Claude is refusing to do a ton of math now",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "s": "The Verge",
-   "score": 2
-  },
-  {
-   "t": "US AI regulations, from principles to (a lack of) actions",
-   "u": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "s": "Ars Technica",
-   "score": 2
-  },
-  {
-   "t": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "s": "Hacker News",
-   "score": 1.9
   }
  ]
 }
