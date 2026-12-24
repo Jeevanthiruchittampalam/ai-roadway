@@ -1828,7 +1828,7 @@
    "t": "Google got Gemini back to the frontier",
    "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
    "s": "Hacker News",
-   "score": 4.9
+   "score": 5
   },
   {
    "t": "Sitting Congress members have ties to Anthropic",
@@ -1893,6 +1893,12 @@
    "score": 4.2
   },
   {
+   "t": "Open-source AI backers are organizing for a Washington fight",
+   "u": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "s": "Hacker News",
+   "score": 3.2
+  },
+  {
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
    "u": "https://news.ycombinator.com/item?id=51020354",
    "s": "Hacker News",
@@ -1951,12 +1957,6 @@
    "u": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
    "s": "MIT Technology Review",
    "score": 2
-  },
-  {
-   "t": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-   "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-   "s": "MIT Technology Review",
-   "score": 2
   }
  ],
  "2026-12-24": [
@@ -1964,7 +1964,13 @@
    "t": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 5.9
+  },
+  {
+   "t": "OpenAI has banned composing music in Codex",
+   "u": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "s": "Hacker News",
+   "score": 3.3
   },
   {
    "t": "AI is giving people an extreme case of future shock",
@@ -2006,6 +2012,18 @@
    "t": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
    "u": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
    "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "Why tech made us feel insane this year",
+   "u": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "s": "The Verge",
    "score": 1
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:41:03.770Z",
+ "updated": "2026-12-24T21:17:13.525Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -19,6 +19,12 @@
    "s": "Hacker News"
   },
   {
+   "d": "2026-12-24",
+   "t": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "s": "Hacker News"
+  },
+  {
    "d": "2026-12-23",
    "t": "Tell HN: Claude is stopping my everything",
    "u": "https://news.ycombinator.com/item?id=51019938",
@@ -29,12 +35,6 @@
    "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
    "s": "TechCrunch"
-  },
-  {
-   "d": "2026-12-22",
-   "t": "I'm canceling my Anthropic Max subscription",
-   "u": "https://news.ycombinator.com/item?id=51002983",
-   "s": "Hacker News"
   }
  ]
 }
