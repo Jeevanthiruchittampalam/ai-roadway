@@ -1822,7 +1822,7 @@
    "t": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
    "u": "https://www.garygitton.com/notes/rattle-lineage-audit",
    "s": "Hacker News",
-   "score": 4.9
+   "score": 5
   },
   {
    "t": "Google got Gemini back to the frontier",
@@ -1869,6 +1869,12 @@
  ],
  "2026-12-23": [
   {
+   "t": "Tell HN: Claude is stopping my everything",
+   "u": "https://news.ycombinator.com/item?id=51019938",
+   "s": "Hacker News",
+   "score": 6
+  },
+  {
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "u": "https://news.ycombinator.com/item?id=51016411",
    "s": "Hacker News",
@@ -1884,7 +1890,7 @@
    "t": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
    "u": "https://news.ycombinator.com/item?id=51027707",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 4.2
   },
   {
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -1926,7 +1932,7 @@
    "t": "Show HN: Tracking HN sentiment on AI labs and their models",
    "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
    "s": "Hacker News",
-   "score": 2.6
+   "score": 2.9
   },
   {
    "t": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -1951,12 +1957,56 @@
    "u": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "s": "MIT Technology Review",
    "score": 2
+  }
+ ],
+ "2026-12-24": [
+  {
+   "t": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "s": "Hacker News",
+   "score": 4.1
   },
   {
-   "t": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "t": "AI is giving people an extreme case of future shock",
+   "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "s": "MIT Technology Review",
+   "score": 2
+  },
+  {
+   "t": "Popular to-do app Things now works with ChatGPT and Claude",
+   "u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "s": "TechCrunch",
    "score": 2
+  },
+  {
+   "t": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "The night sky is not your server farm",
+   "u": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "u": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "u": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
