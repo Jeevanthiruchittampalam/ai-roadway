@@ -1875,8 +1875,20 @@
    "score": 6
   },
   {
+   "t": "Open-source AI backers are organizing for a Washington fight",
+   "u": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "s": "Hacker News",
+   "score": 5
+  },
+  {
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "u": "https://news.ycombinator.com/item?id=51016411",
+   "s": "Hacker News",
+   "score": 4.3
+  },
+  {
+   "t": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "u": "https://news.ycombinator.com/item?id=51027707",
    "s": "Hacker News",
    "score": 4.3
   },
@@ -1885,18 +1897,6 @@
    "u": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
    "s": "Hacker News",
    "score": 4.2
-  },
-  {
-   "t": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "u": "https://news.ycombinator.com/item?id=51027707",
-   "s": "Hacker News",
-   "score": 4.2
-  },
-  {
-   "t": "Open-source AI backers are organizing for a Washington fight",
-   "u": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "s": "Hacker News",
-   "score": 3.2
   },
   {
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -1964,13 +1964,19 @@
    "t": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "u": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "s": "Hacker News",
-   "score": 5.9
+   "score": 6
+  },
+  {
+   "t": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "u": "https://github.com/openai/codex/issues/70477",
+   "s": "Hacker News",
+   "score": 3.9
   },
   {
    "t": "OpenAI has banned composing music in Codex",
    "u": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
    "s": "Hacker News",
-   "score": 3.3
+   "score": 3.4
   },
   {
    "t": "AI is giving people an extreme case of future shock",
@@ -1994,6 +2000,12 @@
    "t": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
    "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "u": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "s": "TechCrunch",
    "score": 2
   },
   {
