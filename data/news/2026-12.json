@@ -1884,7 +1884,7 @@
    "t": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "u": "https://news.ycombinator.com/item?id=51016411",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
   },
   {
    "t": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -1929,14 +1929,14 @@
    "score": 3
   },
   {
-   "t": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-   "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "s": "Hacker News",
-   "score": 2.9
-  },
-  {
    "t": "Show HN: Tracking HN sentiment on AI labs and their models",
    "u": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "s": "Hacker News",
+   "score": 3
+  },
+  {
+   "t": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
    "s": "Hacker News",
    "score": 2.9
   },
@@ -1970,7 +1970,7 @@
    "t": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
    "u": "https://github.com/openai/codex/issues/70477",
    "s": "Hacker News",
-   "score": 3.9
+   "score": 4
   },
   {
    "t": "OpenAI has banned composing music in Codex",
@@ -2035,6 +2035,14 @@
   {
    "t": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "s": "The Verge",
+   "score": 1
+  }
+ ],
+ "2026-12-25": [
+  {
+   "t": "Jensen Huang and the dark side of the founder myth",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
    "s": "The Verge",
    "score": 1
   }
