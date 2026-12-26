@@ -2044,12 +2044,24 @@
    "t": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "u": "https://news.ycombinator.com/item?id=51050528",
    "s": "Hacker News",
-   "score": 3.8
+   "score": 4.1
+  },
+  {
+   "t": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "u": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "s": "Hacker News",
+   "score": 3.2
   },
   {
    "t": "Jensen Huang and the dark side of the founder myth",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
    "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "2026 was the year AI pace-quitting became a thing",
+   "u": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "s": "TechCrunch",
    "score": 1
   }
  ]
