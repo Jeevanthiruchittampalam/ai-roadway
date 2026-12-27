@@ -2103,6 +2103,12 @@
    "score": 1.9
   },
   {
+   "t": "Ask HN: How are you hoping to build a business in the AI era?",
+   "u": "https://news.ycombinator.com/item?id=51063812",
+   "s": "Hacker News",
+   "score": 1.8
+  },
+  {
    "t": "You’ll Need to Update Your Phone More Often Now",
    "u": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
    "s": "Wired",
@@ -2129,10 +2135,22 @@
    "score": 4
   },
   {
+   "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "s": "Hacker News",
+   "score": 3.1
+  },
+  {
+   "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "s": "TechCrunch",
+   "score": 3
+  },
+  {
    "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "u": "https://www.nippon.com/en/articles/-/58275",
    "s": "Hacker News",
-   "score": 2.1
+   "score": 2.8
   },
   {
    "t": "Vibe Printing Is the Future of Manufacturing",
@@ -2144,6 +2162,12 @@
    "t": "It’s Official. I’m a Widget Guy Now",
    "u": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
    "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "Asia-Pacific ends 2026 on high cyber alert",
+   "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "s": "TechCrunch",
    "score": 1
   }
  ]
