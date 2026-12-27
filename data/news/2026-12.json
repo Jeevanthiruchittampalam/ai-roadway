@@ -1944,7 +1944,7 @@
    "t": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "u": "https://github.com/erfanzar/inferrex",
    "s": "Hacker News",
-   "score": 2.3
+   "score": 2.4
   },
   {
    "t": "Meta is glasslighting me on smart glasses privacy",
@@ -2056,7 +2056,7 @@
    "t": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "u": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
    "s": "Hacker News",
-   "score": 3.8
+   "score": 3.9
   },
   {
    "t": "Evil Attractor States in LLMs",
@@ -2079,6 +2079,12 @@
  ],
  "2026-12-26": [
   {
+   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "u": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "s": "Hacker News",
+   "score": 4.7
+  },
+  {
    "t": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
    "u": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
    "s": "Wired",
@@ -2088,13 +2094,7 @@
    "t": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
    "u": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
    "s": "Hacker News",
-   "score": 2.9
-  },
-  {
-   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "u": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "s": "Hacker News",
-   "score": 2.8
+   "score": 3
   },
   {
    "t": "You’ll Need to Update Your Phone More Often Now",
@@ -2105,6 +2105,12 @@
   {
    "t": "Study finds AI chatbots abandon safe medical advice when users push back",
    "u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "s": "TechCrunch",
    "score": 1
   }
