@@ -2082,7 +2082,13 @@
    "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "u": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "s": "Hacker News",
-   "score": 4.7
+   "score": 5
+  },
+  {
+   "t": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "u": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "s": "Hacker News",
+   "score": 3.1
   },
   {
    "t": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -2091,10 +2097,10 @@
    "score": 3
   },
   {
-   "t": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "u": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "t": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "u": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
    "s": "Hacker News",
-   "score": 3
+   "score": 1.9
   },
   {
    "t": "You’ll Need to Update Your Phone More Often Now",
@@ -2112,6 +2118,32 @@
    "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "s": "TechCrunch",
+   "score": 1
+  }
+ ],
+ "2026-12-27": [
+  {
+   "t": "Dedicated cryptanalysis safeguards for Gemini",
+   "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "s": "Google DeepMind",
+   "score": 4
+  },
+  {
+   "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "u": "https://www.nippon.com/en/articles/-/58275",
+   "s": "Hacker News",
+   "score": 2.1
+  },
+  {
+   "t": "Vibe Printing Is the Future of Manufacturing",
+   "u": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "It’s Official. I’m a Widget Guy Now",
+   "u": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "s": "Wired",
    "score": 1
   }
  ]
