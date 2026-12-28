@@ -2129,28 +2129,28 @@
  ],
  "2026-12-27": [
   {
+   "t": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "u": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "s": "Hacker News",
+   "score": 5.2
+  },
+  {
    "t": "Dedicated cryptanalysis safeguards for Gemini",
    "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "s": "Google DeepMind",
    "score": 4
   },
   {
-   "t": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "u": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "s": "Hacker News",
-   "score": 3.9
-  },
-  {
    "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "s": "Hacker News",
-   "score": 3.6
+   "score": 3.7
   },
   {
    "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "u": "https://www.nippon.com/en/articles/-/58275",
    "s": "Hacker News",
-   "score": 3.2
+   "score": 3.3
   },
   {
    "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -2194,13 +2194,73 @@
    "t": "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "u": "https://twitter.com/addyosmani/status/2137276318526148657",
    "s": "Hacker News",
-   "score": 6.1
+   "score": 7
+  },
+  {
+   "t": "Anthropic is stealing researchers' work and banning their accounts?",
+   "u": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "s": "Hacker News",
+   "score": 6
   },
   {
    "t": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
    "u": "https://news.ycombinator.com/item?id=51080871",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 4.3
+  },
+  {
+   "t": "SomebodyGPT – Humans Replace AI",
+   "u": "https://somebodygpt.com/",
+   "s": "Hacker News",
+   "score": 2.4
+  },
+  {
+   "t": "6 ways to stick to your 2027 resolutions with Search",
+   "u": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "s": "Google AI",
+   "score": 2
+  },
+  {
+   "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "I’m ready to hand my inbox over to AI",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "The year AI broke our faith in the written world",
+   "u": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "The AI race to where?",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "2026 was the year that AI changed security forever",
+   "u": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "s": "Ars Technica",
+   "score": 1
+  },
+  {
+   "t": "Math Drama Is Officially the Sexiest Drama",
+   "u": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "The Most Dangerous People on the Internet in 2026",
+   "u": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
