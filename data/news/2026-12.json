@@ -2106,7 +2106,7 @@
    "t": "Ask HN: How are you hoping to build a business in the AI era?",
    "u": "https://news.ycombinator.com/item?id=51063812",
    "s": "Hacker News",
-   "score": 1.8
+   "score": 1.9
   },
   {
    "t": "You’ll Need to Update Your Phone More Often Now",
@@ -2135,10 +2135,22 @@
    "score": 4
   },
   {
+   "t": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "u": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "s": "Hacker News",
+   "score": 3.9
+  },
+  {
    "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "s": "Hacker News",
-   "score": 3.1
+   "score": 3.6
+  },
+  {
+   "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "u": "https://www.nippon.com/en/articles/-/58275",
+   "s": "Hacker News",
+   "score": 3.2
   },
   {
    "t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -2147,10 +2159,10 @@
    "score": 3
   },
   {
-   "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "u": "https://www.nippon.com/en/articles/-/58275",
+   "t": "AI debt insurance cost surges to record level",
+   "u": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
    "s": "Hacker News",
-   "score": 2.8
+   "score": 2.9
   },
   {
    "t": "Vibe Printing Is the Future of Manufacturing",
@@ -2169,6 +2181,26 @@
    "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
    "s": "TechCrunch",
    "score": 1
+  },
+  {
+   "t": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "s": "TechCrunch",
+   "score": 1
+  }
+ ],
+ "2026-12-28": [
+  {
+   "t": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "u": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "s": "Hacker News",
+   "score": 6.1
+  },
+  {
+   "t": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "u": "https://news.ycombinator.com/item?id=51080871",
+   "s": "Hacker News",
+   "score": 4.1
   }
  ]
 }

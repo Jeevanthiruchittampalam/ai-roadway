@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:38:58.284Z",
+ "updated": "2026-12-28T06:19:12.202Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -12,6 +12,12 @@
   "s": "Hacker News"
  },
  "runnersUp": [
+  {
+   "d": "2026-12-28",
+   "t": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "u": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "s": "Hacker News"
+  },
   {
    "d": "2026-12-22",
    "t": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -29,12 +35,6 @@
    "t": "Tell HN: Claude is stopping my everything",
    "u": "https://news.ycombinator.com/item?id=51019938",
    "s": "Hacker News"
-  },
-  {
-   "d": "2026-12-16",
-   "t": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "u": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "s": "TechCrunch"
   }
  ]
 }
