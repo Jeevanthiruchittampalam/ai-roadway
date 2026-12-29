@@ -2132,7 +2132,7 @@
    "t": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
    "u": "https://twitter.com/nicodalporto/status/2137242152950452287",
    "s": "Hacker News",
-   "score": 5.2
+   "score": 5.4
   },
   {
    "t": "Dedicated cryptanalysis safeguards for Gemini",
@@ -2206,13 +2206,19 @@
    "t": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
    "u": "https://news.ycombinator.com/item?id=51080871",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
+  },
+  {
+   "t": "Fraude – Anthropic Wall of Shame",
+   "u": "https://edison-land.github.io/fraude/?lang=en",
+   "s": "Hacker News",
+   "score": 3.9
   },
   {
    "t": "SomebodyGPT – Humans Replace AI",
    "u": "https://somebodygpt.com/",
    "s": "Hacker News",
-   "score": 2.4
+   "score": 2.6
   },
   {
    "t": "6 ways to stick to your 2027 resolutions with Search",
@@ -2224,6 +2230,12 @@
    "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "u": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "s": "TechCrunch",
    "score": 2
   },
   {
@@ -2261,6 +2273,20 @@
    "u": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
    "s": "Wired",
    "score": 1
+  },
+  {
+   "t": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "u": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "s": "TechCrunch",
+   "score": 1
+  }
+ ],
+ "2026-12-29": [
+  {
+   "t": "Every \"rogue AI\" incident was prompted to go rogue",
+   "u": "https://emeraldbook.org/news/dec-2526-2/",
+   "s": "Hacker News",
+   "score": 1.9
   }
  ]
 }
