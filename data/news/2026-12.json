@@ -2162,7 +2162,7 @@
    "t": "AI debt insurance cost surges to record level",
    "u": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
    "s": "Hacker News",
-   "score": 2.9
+   "score": 3
   },
   {
    "t": "Vibe Printing Is the Future of Manufacturing",
@@ -2283,22 +2283,40 @@
  ],
  "2026-12-29": [
   {
+   "t": "Why Anthropic is a bad company",
+   "u": "https://osano.ai/words/anthropic-is-evil",
+   "s": "Hacker News",
+   "score": 4.7
+  },
+  {
+   "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "s": "Hacker News",
+   "score": 3.8
+  },
+  {
    "t": "Anthropic removes Claude feature that silently scanned your devices",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "s": "The Verge",
    "score": 3
   },
   {
-   "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "s": "Hacker News",
-   "score": 2.8
+   "t": "60 of our biggest announcements in 2026",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "s": "Google AI",
+   "score": 3
+  },
+  {
+   "t": "The latest AI news we announced in December 2026",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "s": "Google AI",
+   "score": 3
   },
   {
    "t": "Every \"rogue AI\" incident was prompted to go rogue",
    "u": "https://emeraldbook.org/news/dec-2526-2/",
    "s": "Hacker News",
-   "score": 2.7
+   "score": 2.9
   },
   {
    "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -2315,6 +2333,12 @@
   {
    "t": "A guide to Congress’ big plans for Big Tech",
    "u": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
    "s": "The Verge",
    "score": 2
   },
@@ -2341,6 +2365,20 @@
    "u": "https://www.wired.com/story/the-worst-hacks-of-2026/",
    "s": "Wired",
    "score": 1
+  },
+  {
+   "t": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "s": "TechCrunch",
+   "score": 1
+  }
+ ],
+ "2026-12-30": [
+  {
+   "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "s": "TechCrunch",
+   "score": 2
   }
  ]
 }
