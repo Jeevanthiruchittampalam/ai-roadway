@@ -2144,7 +2144,7 @@
    "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "u": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
    "s": "Hacker News",
-   "score": 3.7
+   "score": 3.8
   },
   {
    "t": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -2286,7 +2286,7 @@
    "t": "Why Anthropic is a bad company",
    "u": "https://osano.ai/words/anthropic-is-evil",
    "s": "Hacker News",
-   "score": 5
+   "score": 5.1
   },
   {
    "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -2374,6 +2374,18 @@
   }
  ],
  "2026-12-30": [
+  {
+   "t": "SpaceX used Anthropic AI to train Grok",
+   "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "s": "Hacker News",
+   "score": 4.4
+  },
+  {
+   "t": "How LLMs work, an intuitive and visual guide",
+   "u": "https://www.jonathanlhuang.com/llms/",
+   "s": "Hacker News",
+   "score": 3.1
+  },
   {
    "t": "Google’s Gemini AI code breach is being investigated by the FBI",
    "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
