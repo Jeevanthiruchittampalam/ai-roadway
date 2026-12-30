@@ -2286,13 +2286,13 @@
    "t": "Why Anthropic is a bad company",
    "u": "https://osano.ai/words/anthropic-is-evil",
    "s": "Hacker News",
-   "score": 4.7
+   "score": 5
   },
   {
    "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
    "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "s": "Hacker News",
-   "score": 3.8
+   "score": 3.9
   },
   {
    "t": "Anthropic removes Claude feature that silently scanned your devices",
@@ -2375,10 +2375,46 @@
  ],
  "2026-12-30": [
   {
+   "t": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "s": "The Verge",
+   "score": 3
+  },
+  {
+   "t": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "u": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "s": "The Verge",
+   "score": 3
+  },
+  {
    "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "s": "TechCrunch",
    "score": 2
+  },
+  {
+   "t": "How to get the AI pop-ups in your Google Docs to go away",
+   "u": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "s": "TechCrunch",
+   "score": 2
+  },
+  {
+   "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "s": "The Verge",
+   "score": 2
+  },
+  {
+   "t": "The year AI hacked it all",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "u": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
