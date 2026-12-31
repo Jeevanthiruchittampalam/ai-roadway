@@ -2286,7 +2286,7 @@
    "t": "Why Anthropic is a bad company",
    "u": "https://osano.ai/words/anthropic-is-evil",
    "s": "Hacker News",
-   "score": 5.1
+   "score": 5.2
   },
   {
    "t": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -2378,13 +2378,13 @@
    "t": "SpaceX used Anthropic AI to train Grok",
    "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "s": "Hacker News",
-   "score": 5
+   "score": 5.2
   },
   {
    "t": "How LLMs work, an intuitive and visual guide",
    "u": "https://www.jonathanlhuang.com/llms/",
    "s": "Hacker News",
-   "score": 4.6
+   "score": 5
   },
   {
    "t": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -2434,7 +2434,31 @@
    "t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
    "u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
    "s": "Hacker News",
-   "score": 3.5
+   "score": 4.3
+  },
+  {
+   "t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "s": "Hacker News",
+   "score": 2.5
+  },
+  {
+   "t": "2026’s biggest power play",
+   "u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "s": "The Verge",
+   "score": 1
+  },
+  {
+   "t": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "u": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "u": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "s": "Wired",
+   "score": 1
   }
  ]
 }
