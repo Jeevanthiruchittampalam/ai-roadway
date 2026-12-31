@@ -1763,16 +1763,16 @@
    "score": 4
   },
   {
+   "t": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "u": "https://openai.com/index/gpt-ada-physics/",
+   "s": "Hacker News",
+   "score": 3.5
+  },
+  {
    "t": "Anthropic designed Rattle to prevent ML research",
    "u": "https://twitter.com/macintogdev/status/2134722652149358923",
    "s": "Hacker News",
    "score": 3.3
-  },
-  {
-   "t": "The next generation of game development",
-   "u": "https://openai.com/index/next-generation-game-development",
-   "s": "OpenAI",
-   "score": 3
   }
  ],
  "2026-12-22": [
@@ -1801,10 +1801,16 @@
    "score": 6
   },
   {
+   "t": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "u": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "s": "Hacker News",
+   "score": 6
+  },
+  {
    "t": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
    "u": "https://news.ycombinator.com/item?id=51000903",
    "s": "Hacker News",
-   "score": 5.4
+   "score": 5.5
   },
   {
    "t": "Ask HN: Any way we could have an additional, non-AI frontpage?",
@@ -1859,12 +1865,6 @@
    "u": "https://openai.com/index/openai-safety-cases-update",
    "s": "OpenAI",
    "score": 4
-  },
-  {
-   "t": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "u": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "s": "Wired",
-   "score": 4
   }
  ],
  "2026-12-23": [
@@ -1887,16 +1887,16 @@
    "score": 4.4
   },
   {
+   "t": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "u": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "s": "Hacker News",
+   "score": 4.4
+  },
+  {
    "t": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
    "u": "https://news.ycombinator.com/item?id=51027707",
    "s": "Hacker News",
    "score": 4.3
-  },
-  {
-   "t": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "u": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "s": "Hacker News",
-   "score": 4.2
   },
   {
    "t": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -2378,13 +2378,13 @@
    "t": "SpaceX used Anthropic AI to train Grok",
    "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 5
   },
   {
    "t": "How LLMs work, an intuitive and visual guide",
    "u": "https://www.jonathanlhuang.com/llms/",
    "s": "Hacker News",
-   "score": 3.1
+   "score": 4.6
   },
   {
    "t": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -2427,6 +2427,14 @@
    "u": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
    "s": "Wired",
    "score": 1
+  }
+ ],
+ "2026-12-31": [
+  {
+   "t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "s": "Hacker News",
+   "score": 3.5
   }
  ]
 }
