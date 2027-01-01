@@ -2212,7 +2212,7 @@
    "t": "Fraude – Anthropic Wall of Shame",
    "u": "https://edison-land.github.io/fraude/?lang=en",
    "s": "Hacker News",
-   "score": 4.1
+   "score": 4.2
   },
   {
    "t": "SomebodyGPT – Humans Replace AI",
@@ -2283,6 +2283,12 @@
  ],
  "2026-12-29": [
   {
+   "t": "Anthropic removes Claude feature that silently scanned your devices",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "s": "The Verge",
+   "score": 5.7
+  },
+  {
    "t": "Why Anthropic is a bad company",
    "u": "https://osano.ai/words/anthropic-is-evil",
    "s": "Hacker News",
@@ -2293,12 +2299,6 @@
    "u": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "s": "Hacker News",
    "score": 3.9
-  },
-  {
-   "t": "Anthropic removes Claude feature that silently scanned your devices",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "s": "The Verge",
-   "score": 3
   },
   {
    "t": "60 of our biggest announcements in 2026",
@@ -2378,7 +2378,7 @@
    "t": "SpaceX used Anthropic AI to train Grok",
    "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
    "s": "Hacker News",
-   "score": 5.2
+   "score": 5.3
   },
   {
    "t": "How LLMs work, an intuitive and visual guide",
@@ -2417,6 +2417,12 @@
    "score": 2
   },
   {
+   "t": "Nobody asked for this AI future",
+   "u": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "s": "Hacker News",
+   "score": 1.8
+  },
+  {
    "t": "The year AI hacked it all",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
    "s": "The Verge",
@@ -2434,7 +2440,7 @@
    "t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
    "u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
    "s": "Hacker News",
-   "score": 4.4
+   "score": 4.5
   },
   {
    "t": "Anthropic Claude Desktop Privacy Class Action Complaint",
@@ -2446,7 +2452,7 @@
    "t": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
    "u": "https://twitter.com/thdxr/status/2138493207973376212",
    "s": "Hacker News",
-   "score": 3.5
+   "score": 3.6
   },
   {
    "t": "Every new Democrat in the House has campaign money from people at Anthropic",
@@ -2458,13 +2464,19 @@
    "t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
    "u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "s": "Hacker News",
-   "score": 3
+   "score": 3.1
   },
   {
    "t": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
    "u": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
    "s": "Hacker News",
-   "score": 3
+   "score": 3.1
+  },
+  {
+   "t": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "u": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "s": "Hacker News",
+   "score": 1.8
   },
   {
    "t": "2026’s biggest power play",
