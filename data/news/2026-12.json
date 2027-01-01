@@ -2343,6 +2343,12 @@
    "score": 2
   },
   {
+   "t": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "u": "https://github.com/colombo-77/trapman",
+   "s": "Hacker News",
+   "score": 1.8
+  },
+  {
    "t": "AI will get cheaper to use, and pricier to build, in 2027",
    "u": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
    "s": "TechCrunch",
@@ -2364,12 +2370,6 @@
    "t": "The Worst Hacks of 2026",
    "u": "https://www.wired.com/story/the-worst-hacks-of-2026/",
    "s": "Wired",
-   "score": 1
-  },
-  {
-   "t": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "u": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "s": "TechCrunch",
    "score": 1
   }
  ],
@@ -2434,13 +2434,37 @@
    "t": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
    "u": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
    "s": "Hacker News",
-   "score": 4.3
+   "score": 4.4
+  },
+  {
+   "t": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "u": "https://www.hallattorneys.com/dockets/anthropic",
+   "s": "Hacker News",
+   "score": 3.8
+  },
+  {
+   "t": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "u": "https://twitter.com/thdxr/status/2138493207973376212",
+   "s": "Hacker News",
+   "score": 3.5
+  },
+  {
+   "t": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "u": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "s": "Hacker News",
+   "score": 3.3
   },
   {
    "t": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
    "u": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
    "s": "Hacker News",
-   "score": 2.5
+   "score": 3
+  },
+  {
+   "t": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "u": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "s": "Hacker News",
+   "score": 3
   },
   {
    "t": "2026’s biggest power play",
@@ -2458,6 +2482,18 @@
    "t": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
    "u": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
    "s": "Wired",
+   "score": 1
+  },
+  {
+   "t": "AI is coming up with math that even experts find strange",
+   "u": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "u": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "s": "TechCrunch",
    "score": 1
   }
  ]
