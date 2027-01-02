@@ -7,28 +7,34 @@
    "score": 3.7
   },
   {
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014",
+   "s": "Hacker News",
+   "score": 3.6
+  },
+  {
    "t": "Ask HN: What career will you switch to when AI replaces developers?",
    "u": "https://news.ycombinator.com/item?id=51146328",
    "s": "Hacker News",
-   "score": 2.9
+   "score": 3.3
   },
   {
    "t": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
    "u": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "s": "Hacker News",
-   "score": 2.8
-  },
-  {
-   "t": "Ask HN: What tools are you using to avoid AI lock in?",
-   "u": "https://news.ycombinator.com/item?id=51147014",
-   "s": "Hacker News",
-   "score": 2.8
+   "score": 2.9
   },
   {
    "t": "The frustrations of Show HN in the AI age",
    "u": "https://timjansen.id/p/feed/post/21",
    "s": "Hacker News",
-   "score": 2.4
+   "score": 2.7
+  },
+  {
+   "t": "Detecting speech without AI in just 18 KiB of C",
+   "u": "https://arxiv.org/abs/2612.49265",
+   "s": "Hacker News",
+   "score": 2.1
   },
   {
    "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -59,6 +65,14 @@
    "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
    "s": "The Verge",
    "score": 1
+  }
+ ],
+ "2027-01-02": [
+  {
+   "t": "2026 in LLMs: The year of tools in a loop",
+   "u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "s": "Hacker News",
+   "score": 2.4
   }
  ]
 }

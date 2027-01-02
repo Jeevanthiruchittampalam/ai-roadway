@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:02:57.783Z",
+ "updated": "2027-01-02T15:17:56.993Z",
  "firstDay": "2026-11-06",
  "months": [
   "2026-11",
@@ -20,16 +20,16 @@
    "s": "Hacker News"
   },
   {
-   "d": "2026-12-28",
-   "t": "Anthropic is stealing researchers' work and banning their accounts?",
-   "u": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "s": "Hacker News"
-  },
-  {
    "d": "2026-12-29",
    "t": "Anthropic removes Claude feature that silently scanned your devices",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "s": "The Verge"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Anthropic is stealing researchers' work and banning their accounts?",
+   "u": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "s": "Hacker News"
   },
   {
    "d": "2026-12-30",
