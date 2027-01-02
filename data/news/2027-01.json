@@ -4,7 +4,37 @@
    "t": "Tell HN: You can't ever change your Anthropic email",
    "u": "https://news.ycombinator.com/item?id=51145835",
    "s": "Hacker News",
-   "score": 3.1
+   "score": 3.7
+  },
+  {
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "u": "https://news.ycombinator.com/item?id=51146328",
+   "s": "Hacker News",
+   "score": 2.9
+  },
+  {
+   "t": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "u": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "s": "Hacker News",
+   "score": 2.8
+  },
+  {
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014",
+   "s": "Hacker News",
+   "score": 2.8
+  },
+  {
+   "t": "The frustrations of Show HN in the AI age",
+   "u": "https://timjansen.id/p/feed/post/21",
+   "s": "Hacker News",
+   "score": 2.4
+  },
+  {
+   "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "s": "The Verge",
+   "score": 2
   },
   {
    "t": "Meet the new tech laws of 2027",
@@ -16,6 +46,18 @@
    "t": "Physical AI’s big year came with warning signs of a possible slowdown",
    "u": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
    "s": "Ars Technica",
+   "score": 1
+  },
+  {
+   "t": "How to regain control of your feed if you’re sticking with social media",
+   "u": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "s": "TechCrunch",
+   "score": 1
+  },
+  {
+   "t": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "s": "The Verge",
    "score": 1
   }
  ]
